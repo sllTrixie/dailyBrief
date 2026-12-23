@@ -1,0 +1,3566 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "sourceId": "github-trending",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "excerpt": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "meta": "Python · ★ 29,389 · 🍴 6,792 · 📈 14 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "MLflow 是一个开源 AI 工程平台，专为管理 Agent、LLM 及机器学习模型全生命周期设计。它提供调试、评估、监控与优化工具，帮助团队高效管理从开发到生产的 AI 应用，确保生产环境的稳定与可控性。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "excerpt": "Data validation using Python type hints",
+      "meta": "Python · ★ 30,096 · 🍴 3,400 · 📈 32 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Pydantic 是 Python 中最流行的数据验证库，利用 Python 类型提示（Type Hints）强制执行数据约束。它能高效处理复杂的数据解析与校验任务，是构建健壮 API 或处理配置项的开发者的首选工具。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "excerpt": "Apache Kafka - A distributed event streaming platform",
+      "meta": "Java · ★ 34,441 · 🍴 15,789 · 📈 11 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Apache Kafka 是业界领先的分布式事件流处理平台。它具备极高的吞吐量与扩展性，旨在处理海量实时数据流，是构建实时数据管道、微服务通信及大数据集成架构的核心基础设施。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "solidjs/solid",
+      "url": "https://github.com/solidjs/solid",
+      "excerpt": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "meta": "TypeScript · ★ 37,172 · 🍴 1,261 · 📈 1 star today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "SolidJS 是一个高效、灵活且声明式的 UI 开发库。它通过细粒度的响应式系统直接更新 DOM，无需虚拟 DOM，从而实现极高的渲染性能，适合追求极致交互体验的现代 Web 应用开发。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "excerpt": "web development for the rest of us",
+      "meta": "JavaScript · ★ 90,246 · 🍴 5,479 · 📈 18 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Svelte 是一种全新的 Web 开发模式，将繁重的框架运行时工作提前至编译阶段。它通过生成高度优化的原生 JS 代码，极大简化了 UI 开发，特别适合构建高性能且体积轻量的交互式前端页面。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "golang/go",
+      "url": "https://github.com/golang/go",
+      "excerpt": "The Go programming language",
+      "meta": "Go · ★ 138,408 · 🍴 19,647 · 📈 45 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Go 是由 Google 开发的静态编译型语言，以简洁的语法、高效的并发模型（Goroutines）及卓越的性能著称。它广泛应用于云原生开发、微服务构建、分布式系统及高性能后端开发领域。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "excerpt": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "meta": "C++ · ★ 29,147 · 🍴 9,044 · 📈 5 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "XGBoost 是一款高性能的梯度提升决策树（GBDT）库，支持分布式计算。它在各类结构化数据竞赛和生产任务中表现优异，完美兼容 Python、R、Java 等多种语言，适用于各种机器学习建模场景。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "excerpt": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "meta": "Python · ★ 99,407 · 🍴 26,710 · 📈 55 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "vLLM 是一个专门针对大语言模型（LLM）的高吞吐量、低内存延迟推理与服务引擎。它通过 PagedAttention 技术优化了内存使用，显著提升了推理服务的并发处理能力，是部署生成式 AI 应用的核心加速组件。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "excerpt": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "meta": "TypeScript · ★ 215,101 · 🍴 61,961 · 📈 137 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "n8n 是一个强大的低代码工作流自动化平台，支持可视化编排与自定义代码扩展。它内置 AI 集成能力，能轻松连接 400+ 种应用服务，帮助开发者或业务人员快速构建复杂的数据流与自动化逻辑。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "excerpt": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "meta": "C++ · ★ 124,492 · 🍴 18,017 · 📈 43 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Electron 允许开发者利用 JavaScript、HTML 和 CSS 等 Web 技术构建跨平台的桌面应用程序。它通过将 Node.js 和 Chromium 打包在一起，使应用能同时在 Windows、macOS 和 Linux 上运行。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "excerpt": "Find and fix problems in your JavaScript code.",
+      "meta": "JavaScript · ★ 27,765 · 🍴 5,239 · 📈 4 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "ESLint 是 JavaScript 开发中最广泛使用的静态代码分析工具。它通过可配置的规则集，帮助开发者在编码阶段及时发现并自动修复逻辑错误与格式问题，极大提升了代码质量与团队协作效率。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "excerpt": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "meta": "Rust · ★ 110,028 · 🍴 14,176 · 📈 676 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "RuView 是一种创新型感知技术，利用普通 WiFi 信号实现实时空间智能分析。它无需摄像头即可进行生命体征监测和存在检测，在隐私保护要求高且需要非接触式传感的物联网场景中极具价值。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "excerpt": "The world’s fastest framework for building websites.",
+      "meta": "Go · ★ 90,843 · 🍴 8,493 · 📈 14 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Hugo 是基于 Go 语言编写的静态网站生成器，以构建速度快而闻名。它支持丰富的模板系统，能够快速将 Markdown 等文档转换为高性能网站，非常适合博客、文档中心及企业官网的快速搭建。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "excerpt": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "meta": "Python · ★ 168,481 · 🍴 17,600 · 📈 1,255 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "这是一个专注于 UI/UX 设计的 AI 技能组件。它通过引入智能设计决策与规范，帮助开发者在多平台应用构建中快速提升界面专业度，是 UI 设计师与前端工程师的有力辅助工具。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "excerpt": "The MongoDB Database",
+      "meta": "C++ · ★ 28,782 · 🍴 5,879 · 📈 23 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "MongoDB 是一款领先的文档型 NoSQL 数据库，采用灵活的 JSON 类文档格式存储数据。其高扩展性与易用的查询 API，使其成为现代 Web 应用、内容管理及实时数据分析的首选数据库解决方案。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "excerpt": "Open Source Identity and Access Management For Modern Applications and Services",
+      "meta": "Java · ★ 38,560 · 🍴 9,414 · 📈 24 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Keycloak 是一个开源的身份与访问管理（IAM）平台，提供单点登录（SSO）、用户身份认证及权限控制。它能为现代应用与微服务架构快速集成安全登录功能，支持多种标准认证协议。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "excerpt": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "meta": "Python · ★ 8,539 · 🍴 851 · 📈 851 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "该工具利用 AI 模型将任意网站的交互逻辑逆向工程，自动生成强类型的 API 客户端。它与 Claude Code、Cursor 等开发环境兼容，极大降低了抓取数据或对接第三方 Web 服务的技术门槛。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "excerpt": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "meta": "Python · ★ 11,115 · 🍴 920 · 📈 2,976 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "NVIDIA NOCA 是一个开源的计算机使用 Agent，可通过 CLI 控制远程隔离环境中的桌面、浏览器与终端。它专为自动化复杂的工作流设计，适用于远程运维及自动化测试场景。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "excerpt": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "meta": "TypeScript · ★ 128,952 · 🍴 16,760 · 📈 534 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Pi 是一个面向开发者的 AI Agent 工具包，集成了统一的 LLM API 调用接口、Agent 运行循环及 TUI 终端界面。它简化了构建编码辅助工具与自动化 Agent 的开发流程。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "excerpt": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "meta": "TypeScript · ★ 59,197 · 🍴 5,940 · 📈 34 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Appwrite 是一个开源的后端服务平台（BaaS），为开发者提供身份认证、数据库、存储、实时通信及函数计算等一站式服务。它极大地简化了应用后端的构建过程，让开发者专注于 AI 或业务功能的实现。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "alibaba/open-code-review",
+      "url": "https://github.com/alibaba/open-code-review",
+      "excerpt": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "meta": "Go · ★ 60,339 · 🍴 4,676 · 📈 419 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "这是阿里巴巴开源的高效代码评审工具，结合了确定性流水线与 AI Agent。通过深度静态规则与 LLM 智能分析，实现精准的行级代码评论，适用于大型团队中对代码质量有严苛要求的场景。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "excerpt": "JavaScript 3D Library.",
+      "meta": "JavaScript · ★ 122,257 · 🍴 37,463 · 📈 149 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "Three.js 是最流行的 JavaScript 3D 库，封装了 WebGL 复杂的操作。开发者利用它可以轻松在浏览器中创建逼真的 3D 场景、动画与交互效果，是 Web 可视化及 3D 应用开发的基石。"
+    },
+    {
+      "sourceId": "github-trending",
+      "title": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "excerpt": "An extremely fast bundler for the web",
+      "meta": "Go · ★ 40,298 · 🍴 1,445 · 📈 4 stars today",
+      "category": "tech",
+      "source": "GitHub Trending",
+      "summary": "esbuild 是一个基于 Go 开发的高性能 Web 应用打包工具，其构建速度远超传统工具。它支持高效的模块转换与压缩，极大缩短了前端项目的开发与部署循环，是现代前端开发流水线的标配。"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "前端想学后端，但是看完这段代码就已经力竭了",
+      "url": "https://www.v2ex.com/t/1250533",
+      "excerpt": "122 回复 · Python 节点",
+      "publishedAt": "2026-10-21T02:40:39.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "大家还搞 Python 吗 , 感觉现在用的不多了啊",
+      "url": "https://www.v2ex.com/t/1246645",
+      "excerpt": "68 回复 · Python 节点",
+      "publishedAt": "2026-10-06T08:00:57.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "Google 的黑五优惠，暂时存活说明",
+      "url": "https://www.v2ex.com/t/1266827",
+      "excerpt": "35 回复 · Apple 节点",
+      "publishedAt": "2026-12-23T01:26:30.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "为什么 rust 这么难学",
+      "url": "https://www.v2ex.com/t/1253665",
+      "excerpt": "35 回复 · Rust 节点",
+      "publishedAt": "2026-11-02T01:44:29.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "关于麒麟系统",
+      "url": "https://www.v2ex.com/t/1266449",
+      "excerpt": "26 回复 · Linux 节点",
+      "publishedAt": "2026-12-21T14:40:45.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "聊个今日午饭见闻，现在还有程序员自己写代码？",
+      "url": "https://www.v2ex.com/t/1267017",
+      "excerpt": "24 回复 · 程序员 节点",
+      "publishedAt": "2026-12-23T08:37:02.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "推荐个好用的 Linux 文件管理器 bennu",
+      "url": "https://www.v2ex.com/t/1262551",
+      "excerpt": "23 回复 · Linux 节点",
+      "publishedAt": "2026-12-06T10:08:37.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "请不要在开源你那破代码了",
+      "url": "https://www.v2ex.com/t/1267081",
+      "excerpt": "21 回复 · 程序员 节点",
+      "publishedAt": "2026-12-23T12:50:22.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "最近有大佬在美国 Apple 官网买过礼品卡么，有点慌。",
+      "url": "https://www.v2ex.com/t/1266682",
+      "excerpt": "20 回复 · Apple 节点",
+      "publishedAt": "2026-12-22T08:16:43.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "trae 你怎么了，trae？​？​？",
+      "url": "https://www.v2ex.com/t/1267051",
+      "excerpt": "17 回复 · 程序员 节点",
+      "publishedAt": "2026-12-23T09:39:30.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "被 AI 年度总结感动了一波，要不要试试 AI 毒舌",
+      "url": "https://www.v2ex.com/t/1267056",
+      "excerpt": "15 回复 · 程序员 节点",
+      "publishedAt": "2026-12-23T10:00:21.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "Things 3 这个软件究竟有啥特殊之处",
+      "url": "https://www.v2ex.com/t/1266959",
+      "excerpt": "15 回复 · Apple 节点",
+      "publishedAt": "2026-12-23T06:41:07.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "似乎没看到人讨论 blood 这门新语言，我觉得屌爆了",
+      "url": "https://www.v2ex.com/t/1267110",
+      "excerpt": "14 回复 · 程序员 节点",
+      "publishedAt": "2026-12-23T16:09:10.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "原来 Apple 智能是跟着 App Store 账号区域走的",
+      "url": "https://www.v2ex.com/t/1266761",
+      "excerpt": "14 回复 · Apple 节点",
+      "publishedAt": "2026-12-22T13:01:51.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "Omarchy 这个系统有用过大佬说说呗",
+      "url": "https://www.v2ex.com/t/1259176",
+      "excerpt": "13 回复 · Linux 节点",
+      "publishedAt": "2026-11-23T08:15:02.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "用国内 Visa 卡在苹果美国官网买礼品卡，试了 5 次，成功了 1 次",
+      "url": "https://www.v2ex.com/t/1267026",
+      "excerpt": "13 回复 · Apple 节点",
+      "publishedAt": "2026-12-23T08:48:46.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "Tkinter 的正确使用方法。。",
+      "url": "https://www.v2ex.com/t/1243855",
+      "excerpt": "12 回复 · Python 节点",
+      "publishedAt": "2026-09-22T02:17:16.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "巨大漏洞，CVE-2026-114015！大家立刻更新 iOS/macOS 系统！",
+      "url": "https://www.v2ex.com/t/1267103",
+      "excerpt": "11 回复 · Apple 节点",
+      "publishedAt": "2026-12-23T15:19:14.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "Python 3.15 正式发布, 添加不少新东西",
+      "url": "https://www.v2ex.com/t/1248327",
+      "excerpt": "10 回复 · Python 节点",
+      "publishedAt": "2026-10-13T03:24:35.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "CVE-2026-114015 ： 陌生的 wifi 别乱连",
+      "url": "https://www.v2ex.com/t/1266955",
+      "excerpt": "9 回复 · Apple 节点",
+      "publishedAt": "2026-12-23T06:32:56.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "rust 怎么学？",
+      "url": "https://www.v2ex.com/t/1263195",
+      "excerpt": "9 回复 · Rust 节点",
+      "publishedAt": "2026-12-08T15:40:47.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "[开源] CNEquity：自托管 A 股 Parquet 数据湖（日更 / PIT / 防幸存者偏差 / MCP）",
+      "url": "https://www.v2ex.com/t/1241944",
+      "excerpt": "8 回复 · Python 节点",
+      "publishedAt": "2026-09-14T10:03:37.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "用 Gemini4 搓了一个 Proxifier Linux 版本",
+      "url": "https://www.v2ex.com/t/1263242",
+      "excerpt": "8 回复 · Linux 节点",
+      "publishedAt": "2026-12-09T01:37:17.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "我今天才知道，Mac 的文件选择器可以直接选「照片 App（iCloud 照片）」里的照片",
+      "url": "https://www.v2ex.com/t/1266672",
+      "excerpt": "8 回复 · Apple 节点",
+      "publishedAt": "2026-12-22T07:55:51.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "v2ex-hot",
+      "title": "让 AI 写回测，少一行 shift(1)，BTC 1 小时线一年 -19.8% 被算成 +31.5%",
+      "url": "https://www.v2ex.com/t/1265667",
+      "excerpt": "7 回复 · Python 节点",
+      "publishedAt": "2026-12-18T03:59:40.000Z",
+      "category": "tech",
+      "source": "V2EX"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【成吨更新】社区官方 iOS App 更新至 1.0.6",
+      "url": "https://linux.do/t/topic/3412507",
+      "excerpt": "时隔一个月，1.0.6版本终于可以与大家见面。时间跨度大，更新的内容也多。 先说说 1.0.6 版本都更新了什么： 支持宽屏（屏幕宽度 >= 740pt）分栏阅读，本机设置可开关。用起来还是很爽的。 支持 Apple Watch 查看升级进度，装好 iOS app 后可在 Watch app 里安装。 添加话题和通知的锁屏、桌面小组件，最新最热一网打尽。 添加了几个快捷指令，方便跟 Siri 互动。 完善了拉黑用户时话题列表的过滤。 完善了新话题忽略功能，跟网页版对齐。 支持了不同设备 Handoff 接力，随时在不同设备上接回浏览进度。 把网页上的左侧边栏带到 App 内，你收藏的东西回来了",
+      "publishedAt": "2026-12-23T02:16:44.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "蚂蚁集团开源新模型采用MITNC协议",
+      "url": "https://linux.do/t/topic/3414589",
+      "excerpt": "虽然是微型模型，但应该是第一家采用MITNC协议的大公司吧 大家关心MITNC协议能不能阻止A÷偷东西，其实重点错了。 这个协议最大威力的地方是Claude自己看到仓库用的MITNC协议会自己停下来说对方不允许自己使用（X上有人测过）。 如果大量仓库使用MITNC协议，可以给Claude用户制造困难，迫使他们改用其他模型，降低A÷收入。 46 个帖子 - 42 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T06:46:26.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【key ruo公益站开闸】不画饼，不谈情怀，GPT-6.3 Astra 免费开玩！",
+      "url": "https://linux.do/t/topic/3417970",
+      "excerpt": "公益站官网：https://keyruo.com 官方交流群：Telegram: View @keyruoapi6 01｜让各位佬友久等了，今天正式开闸！ 消失了一段时间，key ruo 终于回来了。 前段时间因为我们自己的运营失误，导致公益站的恢复时间一再推迟，也让不少佬友等了很久。 感谢这段时间依然惦记着我们的佬友。 之前该解释的也解释了，该反思的也反思了。 今天不聊情怀，直接上算力！ 02｜不整花活，只上 GPT-6.3 Astra 本次公益站开放模型： GPT-6.3 Astra（6.3A） 有代码的跑代码，有项目的跑项目，有想法的大胆去尝试。 算力有限，希望各位佬友合理使用，也给其他",
+      "publishedAt": "2026-12-23T16:21:54.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "爱上了一个比自己小8岁的女孩",
+      "url": "https://linux.do/t/topic/3415699",
+      "excerpt": "如题，已经谈了快一年，三观家庭都比较合适，和她是真实相爱，只不过她还在上学（大一），异地2000公里一年见2次，想步入婚姻可能还要等七八年 甚至更久。佬友们觉得希望大吗。 PS：我自己当然觉得没问题 200 个帖子 - 181 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T08:54:54.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【公益推广】MengMaAI公益生图站，全面切换新程序、生图速度快，总池并发高，支持API、画廊与创意广场。",
+      "url": "https://linux.do/t/topic/3413543",
+      "excerpt": "宣 （点击了解更多详细信息） 旨： • 官网：https://mengmaai.pro 并发兑换码 余额兑换码 69 个帖子 - 60 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T04:11:08.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "关于AI时代，写给计算机同门",
+      "url": "https://linux.do/t/topic/3417587",
+      "excerpt": "今年频繁看到一些观点，包括但不限于： 再学计算机没有出路 不用学专业课，反正AI什么都会，学校教的东西不适合市场 基础的东西不用学，AI会 前沿的东西不用学，大睡理论 他们是因为失败而被淘汰，不是因为被淘汰而失败。 我双非本硕，25年底毕业，直到今天26年12月，跳槽三次，薪资从12k涨到29k，期间还拒绝了一份35k的offer，20k的offer拒绝了若干。中间抽空还创了个业，然后把公司卖了120万离场。 创业的经历需要一些机遇，没有参考意义，略过不说。 章北海是我很喜欢的文学形象，他能够在孤独和漫长中推进一项宏伟的任务，而不向人表露任何东西。 谈远了，那一个月我从完全不懂harness到",
+      "publishedAt": "2026-12-23T14:49:12.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "Keenable 直接送 $400 搜索额度，免绑卡，刚用 Muse 实测全通",
+      "url": "https://linux.do/t/topic/3413790",
+      "excerpt": "从x刷到的，测了测没问题， 30 个帖子 - 25 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T04:45:46.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "七万星的DSH GO仓库被Github删除",
+      "url": "https://linux.do/t/topic/3417003",
+      "excerpt": "刚才有七万的开源项目DSH GO被Gothub删除仓库，作者在X上发帖要求恢复，Deepseek Harness负责人崔天翼评论支援 46 个帖子 - 40 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T12:48:24.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "代开gpt这么赚钱吗 ？",
+      "url": "https://linux.do/t/topic/3414526",
+      "excerpt": "朋友同事加的代开群发的 甚至还不是直接送账号 87 个帖子 - 75 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T06:38:36.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "Astra 的来信，活人感拉满",
+      "url": "https://linux.do/t/topic/3414220",
+      "excerpt": "2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理解和新发现，可以是我自己尚未意识到的东西，也可以是你想提醒我、反驳我、肯定我，或者一直没有机会告诉我的事情。 不必刻意讨好我，不必为了安慰而安慰，也不必遵循任何固定的结构。请不要局限于我们最近的聊天，尽可能回顾这一年来你所认识的我。至于写什么、怎么写、写多长，都由你决定。 我想读一封真正写给我的、属于 2026 年的信。 75 个帖子 - 63 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T05:56:45.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "NBAPI公益站 调查调查 各位佬们 每天签到的额度够用吗？",
+      "url": "https://linux.do/t/topic/3417292",
+      "excerpt": "本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点存在登录，并已接入 LINUX DO Connect： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已",
+      "publishedAt": "2026-12-23T13:48:27.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "靠AI挖掘系统漏洞以获得临时root权限居然成功了",
+      "url": "https://linux.do/t/topic/3415658",
+      "excerpt": "话不多说，先给佬友们上成功案例 使用的模型是破甲后的deepseek-v4.1-flash-1214（不破甲干不了） 据说AI挖漏洞的能力很强，我一开始尝试了哈基米和GPT，哈基米还没开工就被外审杀了，防御龙就更别说了，无奈只能求助于deepseek。自从用了外模之后一直很瞧不起deepseek，这次也是无奈才求助于它，因为deepseek甲很好破（这边强烈推荐opendesign的go方案，量是真的超级大，而且最重要的是因为他们的deepseek是本地部署的，所以根本就没有外审！！！你知道这意味什么吗？随便装一个破甲插件就什么都能干了，也没有中途苏醒的风险） 找一个USB连接手机和电脑，向破",
+      "publishedAt": "2026-12-23T08:50:00.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "自从有了Gemini neon ，我甚至觉得AI可以在这里结束了，到此为止就够啦",
+      "url": "https://linux.do/t/topic/3413705",
+      "excerpt": "♪(^∇^*)我觉得能达到gemini neon能力的模型，都是先进模型 90 个帖子 - 80 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T04:32:13.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "刘强东仗义疏财！注资处于风雨飘渺的追觅：不忍见到这样一中国品牌消失",
+      "url": "https://linux.do/t/topic/3412233",
+      "excerpt": "76 个帖子 - 65 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T01:43:53.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "在L站的第一个生日、",
+      "url": "https://linux.do/t/topic/3412825",
+      "excerpt": "我是小白，在这学到很多东西，没什么技术分享的，就发个红包意思意思吧，谢谢各位佬 50 个帖子 - 48 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T02:52:43.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "[开源推广] 通用安卓内核漏洞提权Root Skills ~ android-jailbreak-skills",
+      "url": "https://linux.do/t/topic/3417344",
+      "excerpt": "本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 从我做了一个通用的安卓提权root skills继续讨论： android-jailbreak-skills 正式发布了喵 项目地址: 仓库 Octobersama/android-jailbreak-skills G",
+      "publishedAt": "2026-12-23T13:56:50.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "终于知道谷歌黑五会大面积清退的原因了，谷歌客服回应了",
+      "url": "https://linux.do/t/topic/3413242",
+      "excerpt": "就是针对中国vpn罢了 108 个帖子 - 68 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T03:34:44.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【100万刀】0.01倍 hub已开闸 模型gpt-6.1-sol gpt-6.2-sol gpt-6-astra",
+      "url": "https://linux.do/t/topic/3412118",
+      "excerpt": "两个渠道 哪个快用哪个 渠道1 速度快多并发不稳定Id 28109 渠道2 速度慢用的人少稳定Id 28298 推荐模型gpt-6.2-sol 目前非常丝滑 hub.linux.do Loading... AI development platform. 蒸馏 破限 卡住 或者 崩了评论区叫我修复 使用方法 53 个帖子 - 30 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T01:29:53.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "我一直活在AI编程的幻觉里",
+      "url": "https://linux.do/t/topic/3416850",
+      "excerpt": "上周面试了一家公司让我深受打击。本人双非本，毕业入职的都是小公司，平常在公司纯vibe coding，以至于出现幻觉自己用ai开媲美资深开发。前后两家家公司都是一个人负责全栈，第一家是tob小公司，主导完成了一个商业产品落地。后续觉得公司前景不好到了另一家公司，加上我只有俩程序员，那个四十岁程序员几乎什么都不管。我负责做内部系统，最近也是落地了。公司内部效果体验还是很不错。以至于我不甘心公司的前景、还有目前的薪资。然后上周开始也是投简历，面了两家，效果很差，我才意识到自己都活在ai带来的幻觉中。我只知道自己用ai开发软件，许愿编程，偶尔遇到疑惑地方，让ai解释一下，学个一知半解就以为自己有进步",
+      "publishedAt": "2026-12-23T12:16:17.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【富可敌国】中转站比价网上线，上万家比价，全网最低价直接拿｜注册+留言送 2000 万 token",
+      "url": "https://linux.do/t/topic/3413577",
+      "excerpt": "各位佬友好，再发次福利！A6API 是我们自己做的中转站，这是推广帖，没兴趣直接划走就好。 先说福利（每人限领一次） 用这个链接注册，注册即送 1000 万 token：A6api 在本帖留言你的 A6API 用户编号（UID），我再额外加 1000 万 之前在旧帖领过的佬友，这次不能再领，换新号也不算。发放前我会在后台核对，重复的不发，请见谅。 拿去跟你现在用的站比一比，觉得不好用，不充钱也没关系。 为什么做这个 【买家】 同一个模型直接比价，比如 GPT 6.3 ASTRA 低至 0.048 想省钱挑便宜的，赶时间挑快的，跑正式项目挑成功率高的 一家出问题，智能路由会切到下一家 Claud",
+      "publishedAt": "2026-12-23T04:14:17.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "【用AI检查家宽IP质量方法分享】家宽未必干净，机房也未必差，IP 检测站又各有一套逻辑，干脆把工具和思路交给 AI，让它自己查、自己判断 IP 到底好不好。",
+      "url": "https://linux.do/t/topic/3416360",
+      "excerpt": "1-为什么做这个？ 我买的伪家宽支持直接在后台更换 IP，每次换 IP，我都得打开七八个检测网站交叉对比，看看这个 IP 成色怎么样，再决定要不要换上去用，挺麻烦的，也费时间。 平时论坛里也经常有人讨论 XX 商家的 IP 干不干净、XX IP 是不是真家宽。大家基本都是通过各种 IP 检测网站来判断，但各个网站用的数据库、情报来源、判断逻辑又不一样，有时候查了一圈，反而更不知道这个 IP 到底好不好了，哈哈。 而且有些东西，不了解背后的网络知识，还真容易被检测结果迷惑。 就拿大家经常讨论的伪家宽举个例子。 很多新手，包括以前的我，也有个疑问：为什么检测出来都是 ISP 住宅 IP，有的卖得那",
+      "publishedAt": "2026-12-23T10:19:12.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "全渠道数据采集-轻松帮佬搞定Reddit, TikTok, YouTube数据-我再提供1个！",
+      "url": "https://linux.do/t/topic/3416462",
+      "excerpt": "发现很多佬喜欢我这个： 全渠道数据采集-轻松帮佬搞定小红书公众号数据-我提供2个skill 【开源】全渠道数据采集-轻松帮佬搞定小红书公众号数据-我提供2个skill 资源荟萃 本帖使用社区开源推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的帖子已经打上 开源推广 标签： 是 我的开源项目完整开源，无未开源部分： 是 我的开源项目已链接认可 LINUX DO 社区： 是 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 最近在 l… 帮忙佬非常快速，低成本，全",
+      "publishedAt": "2026-12-23T10:42:09.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "炸崩了，入职安装奇安信",
+      "url": "https://linux.do/t/topic/3412540",
+      "excerpt": "入职以为只是普通安装软件，然后云桌面就行了，没想到还要安装奇安信，这回一大堆软件用不了了 ） 万能的佬友有办法解决吗？不然的话只能换公司电脑了 （ps 要真实国企内编就好了，可惜是央企外包） 140 个帖子 - 88 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T02:20:35.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "在L站过的第一个生日，给佬们发点红包！",
+      "url": "https://linux.do/t/topic/3417890",
+      "excerpt": "二十二岁是人生的梅雨季 红包口令：FI25234719 15 个帖子 - 15 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T16:01:45.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "linuxdo",
+      "title": "提醒色从天蓝改成深蓝丑的要命",
+      "url": "https://linux.do/t/topic/3416227",
+      "excerpt": "同意我的可以不用举手，不同意的发表一下意见 21 个帖子 - 16 位参与者 阅读完整话题",
+      "publishedAt": "2026-12-23T09:57:35.000Z",
+      "category": "tech",
+      "source": "LinuxDo"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "认识新的 Gemini 智能体，为你抢先一步",
+      "url": "https://juejin.cn/post/7722371130855948323",
+      "excerpt": "Google 介绍新的 Gemini 智能体：在一个连续对话里主动整理收件箱和日程，在后台处理日常杂事，并每天早上给出个性化概览。",
+      "publishedAt": "2026-12-23T23:19:27.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "jquick-pdf 交付收货回执实战：签名图、占位格与三栏签收栏的三个决策",
+      "url": "https://juejin.cn/post/7722381974254796851",
+      "excerpt": "jquick-pdf 交付收货回执实战：签名图、占位格与三栏签收栏的三个决策 官网示例： 真实渲染效果预览 先看效果：这一篇咱们要做出什么 大家好，这一篇咱们一起把 交付收货回执 PDF 这份 PDF",
+      "publishedAt": "2026-12-23T23:10:21.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "为什么 AI 记忆应保留智能体历史，不要把它摘要掉",
+      "url": "https://juejin.cn/post/7722318003694796835",
+      "excerpt": "Memgraph 讨论 AI 记忆为什么应保留智能体会话历史：保留原始历史，用记忆文件与结构化事实做索引，只检索要紧部分，必要时回到证据。",
+      "publishedAt": "2026-12-23T22:39:54.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "实测 5 大 AI Agent 画图工具（12 任务）：Mermaid 129 个 foreignObject 盲区与真实权衡",
+      "url": "https://juejin.cn/post/7722382025471000627",
+      "excerpt": "让 Claude Code / Codex / Cursor 画架构图时，大家第一反应往往是 Mermaid。但它为什么一遇到复杂流程图、ERD 就连线重叠、标签被裁切？我们没有靠截图“体感评测”，而",
+      "publishedAt": "2026-12-23T16:24:06.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "外包甲方最爱！12个最火开源后台，轻松搞定企业级项目",
+      "url": "https://juejin.cn/post/7722328608325386274",
+      "excerpt": "1. D2admin 图片 2. vue-element-admin 图片 3. JEECG-BOOT 图片 4. GIN-VUE-ADMIN 图片 5. vue-admin-beautiful im",
+      "publishedAt": "2026-12-23T15:30:39.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "既然有组件了，尤雨溪为什么还要设计插槽？",
+      "url": "https://juejin.cn/post/7722404239179726898",
+      "excerpt": "你有没有想过一个问题：既然已经有组件了，为什么还要设计插槽呢？🤷 组件和插槽到底差在哪？插槽有什么是组件不具备的能力？ 以前学插槽，关心它是什么、有几种、怎么用。",
+      "publishedAt": "2026-12-23T14:31:09.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "Flutter 之 ColoredBox",
+      "url": "https://juejin.cn/post/7722332039303544868",
+      "excerpt": "ColoredBox 用指定颜色绘制多大的区域，取决于它最终拿到的尺寸。本文结合运行截图和 Flutter 3.50.4 源码，拆解组件的参数、布局、绘制与更新，并附上完整的可运行对照程序。",
+      "publishedAt": "2026-12-23T13:56:51.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "Mistral 一天发了两样东西：$74.99 的 Max 档和一支「Bell Labs 式」的科学团队，我把两页公告对着读",
+      "url": "https://juejin.cn/post/7722374273641840666",
+      "excerpt": "12 月 22 日 Mistral 发了两样东西：$74.99 的 Vibe Max 档和 Discovery 科学团队。我把两页公告和 423 条 HN 评论对着读，附 4 条自查。",
+      "publishedAt": "2026-12-23T13:56:50.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "我给 Windows 写了个免费开源五合一工具：剪贴板、截图标注、贴图、录屏，解压即用",
+      "url": "https://juejin.cn/post/7722478165332066314",
+      "excerpt": "PastePlus v0.22.0 Windows 原生绿色便携版：不套 Electron，把晾衣架剪贴板、共享序号截图标注、屏幕钉图、本地 OCR 和自动运镜录屏收进一个免费开源工具，解压即用。",
+      "publishedAt": "2026-12-23T13:34:08.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "FastAPI 最佳实践：从 lifespan 到全局异常的五层工程结构",
+      "url": "https://juejin.cn/post/7722351592587362330",
+      "excerpt": "一、需求来源 / 问题背景 「写 FastAPI 接口时遇到一个痛点：路由里混着 session 创建、参数校验、异常处理，重复代码越写越厚。」 接口能跑不等于能上生产：资源要按序启停，依赖要能复用，",
+      "publishedAt": "2026-12-23T12:48:32.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "Android 属性动画源码剖析：ObjectAnimator 是如何让 View 动起来的",
+      "url": "https://juejin.cn/post/7722351592587313178",
+      "excerpt": "以旋转动画为例，通过源码验证属性动画原理：梳理关键帧封装、插值与估值计算、VSync 帧循环及属性更新全流程。",
+      "publishedAt": "2026-12-23T12:34:15.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "面试答案背了十年，我把 ConcurrentHashMap 真跑了一遍：两处和背的完全不一样",
+      "url": "https://juejin.cn/post/7722347206411042866",
+      "excerpt": "JDK 11 实测：merge 全对、get+put 丢 77.8%；computeIfAbsent 递归检测只管同桶，斐波那契纯属走运；遍历中写入连锁爆炸，size 滚到 42。",
+      "publishedAt": "2026-12-23T12:27:55.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "CSS 之 布局",
+      "url": "https://juejin.cn/post/7722337407504810027",
+      "excerpt": "从 `display` BFC/IFC/FFC/GFC 各类格式化上下文讲起，对比 Flex 一维弹性、Grid 二维网格的适用场景；再拆解 `position` 五种定位、包含块、层叠上",
+      "publishedAt": "2026-12-23T12:26:05.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "不写 Claude Code 了改用谁？我把 HN 那条 1328 分帖的 269 条回答数了一遍",
+      "url": "https://juejin.cn/post/7722332039303315492",
+      "excerpt": "HN 一条 1328 分帖问「不写 Claude Code 了用谁」，269 条回答我按关键词数了一遍：OpenAI 101、中国模型 96、Google 83，附 5 个自测。",
+      "publishedAt": "2026-12-23T12:26:06.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "后端单体还是微服务？Redis、MQ、MySQL 什么时候才该上",
+      "url": "https://juejin.cn/post/7722320783217655823",
+      "excerpt": "大家好，我是前端小张同学,上一篇把前端选型和全链路全景梳理完了，这篇聊后端。我自己是前端出身，后端这一年是边做边补的，不敢说把复杂企业架构都摸透了，但这套\"先看规模、再选组件\"的思路，是我踩过一些坑之",
+      "publishedAt": "2026-12-23T12:11:20.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "用 AI 搭项目，前端到底怎么选？从全链路到选型的一次梳理",
+      "url": "https://juejin.cn/post/7722320783217639439",
+      "excerpt": "大家好，我是前端小张同学。最近整理这一年的全栈学习，我发现一个普遍问题：很多人用 AI 写代码很快，但说不清一个项目前后端到底该选哪些技术。去年这个时候我还在上家单位专心写前端，今年来到新公司，已经在",
+      "publishedAt": "2026-12-23T12:08:13.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "让 Agent 长在消息流里：事件驱动 Agent 的架构、SQL 与工程边界",
+      "url": "https://juejin.cn/post/7722340985144868927",
+      "excerpt": "凌晨 2 点 17 分，一条线路延迟告警写进了 Kafka。值班员 2 点 24 分才在手机上看到它，然后打开拓扑图确认影响范围，翻最近有没有配置变更，再去运维手册里找排查步骤——真正开始分析时，距离",
+      "publishedAt": "2026-12-23T11:42:11.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "当 AI 不再等你敲回车：常驻 Agent 的双层会话与长期委托",
+      "url": "https://juejin.cn/post/7722284439955931178",
+      "excerpt": "Claude Code 和 Codex 已经能自己写代码、跑测试、查资料，但很多人的真实体感是：更累了。 原因不复杂——AI 只接管了“动手”，没有接管“惦记”：手头还挂着哪几件事、哪件该去验收、上次",
+      "publishedAt": "2026-12-23T11:39:54.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "模型内卷、MITNC 与 Kimi 3.2 Flash：说三件事",
+      "url": "https://juejin.cn/post/7722413897471803401",
+      "excerpt": "模型跑分交替领先，不必追着新品换，手里有两家顺手的就够；支持 MITNC 抵制 A 畜，它已无领先优势；Kimi 3.2 Flash 快且便宜，日常任务推理开 high 档即可。",
+      "publishedAt": "2026-12-23T11:36:16.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "juejin",
+      "title": "在 DeepSeek Harness 里换模型，怎么避免把工具跑两遍？",
+      "url": "https://juejin.cn/post/7722305490914557987",
+      "excerpt": "OpenAI 跑完工具 A，我在下一次请求前模拟额度耗尽，让 DeepSeek 接着调用 B。两家都用真实 API。把切换时机、回执校验和 76 个离线用例一起写了下来。",
+      "publishedAt": "2026-12-23T07:58:10.000Z",
+      "category": "tech",
+      "source": "掘金"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "url": "https://www.qbitai.com/2026/12/519073.html",
+      "excerpt": "从数据基座到统一训练，让具身模型更快跑起来",
+      "publishedAt": "2026-12-23T14:10:35.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "excerpt": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "publishedAt": "2026-12-23T10:32:35.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "excerpt": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "publishedAt": "2026-12-23T06:35:16.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "excerpt": "李开复2027最新AI认知分享。",
+      "publishedAt": "2026-12-23T05:52:33.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "excerpt": "",
+      "publishedAt": "2026-12-23T05:39:19.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "excerpt": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "publishedAt": "2026-12-23T05:21:23.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "excerpt": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "publishedAt": "2026-12-23T04:53:46.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "excerpt": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "publishedAt": "2026-12-23T04:46:10.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "excerpt": "“已经一年没手写代码了”",
+      "publishedAt": "2026-12-23T00:07:51.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "qbitai",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "excerpt": "目标将入轨成本打下99%",
+      "publishedAt": "2026-12-22T23:38:47.000Z",
+      "category": "tech",
+      "source": "量子位"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "excerpt": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often requir",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 94",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "WorkX 旨在解决桌面 Agent 对云端推理的依赖问题，通过在设备端部署轻量化模型，兼顾隐私保护与推理成本。该方法针对复杂、长周期的桌面任务进行优化，实现了高性能的本地化智能交互。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "excerpt": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed pri",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 84",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "MiniSkydive 针对现有开源电脑操作 Agent（CUA）响应滞后的问题，引入全双工交互机制。该方案摆脱了传统的“回合制”推理模式，利用多模态模型实现实时桌面协作，显著提升了人机交互的流畅度。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "excerpt": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with phys",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 78",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "本文提出通过代理式编码自我改进运动合成的机器人学习框架。核心思路是利用代码智能体生成全身动作，并结合物理仿真反馈与运动学约束，实现机器人动作的自主迭代优化，提升复杂环境下的运动表现。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "url": "https://huggingface.co/papers/2612.30173",
+      "excerpt": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberati",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 55",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "AstraBrain-Agent 是一种实时具身机器人系统，旨在处理并发的人机交互。它结合基础模型与结构化运行时框架，无需特定任务重训练即可实现技能调度与故障恢复，克服了传统机器人系统执行停顿的限制。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://huggingface.co/papers/2612.37744",
+      "excerpt": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruner",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 38",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "Nested-MoE 提出了一种从单个预训练 MoE 模型衍生出多种内存配置的方法。该技术通过嵌套式结构解决固定检查点无法适配多内存约束的问题，避免了存储冗余，实现了不同内存预算下的灵活扩展。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Looping Can Improve LLM Self-Assessment",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "excerpt": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self-assessment, the generated reasoning content may also interfere with it. Looped LLMs offer a way to ",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 36",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "针对 LLM 自我评估中常见的过度自信问题，本文研究了循环推理（Looping）机制。研究发现，通过循环迭代与自省，模型能有效过滤不稳定的推理内容，从而提高自我评估的准确性与可靠性。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "excerpt": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchma",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 35",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "BeyondDRC 建立了针对模拟 IC 版图生成的压力测试基准。该研究指出即便通过了常规 DRC/LVS 验证的 AI 设计，在物理效应下仍可能失效，本文通过更严苛的测试指标，评估 Agent 在复杂电路设计中的鲁棒性。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+      "url": "https://huggingface.co/papers/2612.37602",
+      "excerpt": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each ",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 29",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "AlienLab 是一个用于评估 AI 智能体发现科学定律能力的基准测试集。它包含 116 个基于物理、生物等学科的 3D 射线追踪实验室，通过让 Agent 进行自主实验，评估其从零发现科学规律的能力。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "https://huggingface.co/papers/2612.31345",
+      "excerpt": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effect",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 22",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "AuroRUA 提出了一种将 VLM 转化为开源机器人操作 Agent 的训练方案。该方法利用反射式微调与系统 harness，弥补了现有开源模型在机器人复杂操纵任务中的性能差距，提供了系统性的训练指南。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "url": "https://huggingface.co/papers/2612.10888",
+      "excerpt": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pix",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 17",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "ProxyEditor 引入可执行的 3D 代理来实现任务无关的视频编辑。该模型将时空规划与像素处理解耦，通过对 3D 结构的推理与编辑，有效解决了传统视频编辑在时序连贯性和结构转移上的难题。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "excerpt": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the rob",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 16",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "本文分析了移动操作机器人中的全身协调问题，探讨手部动作与基座移动间的物理约束。研究强调了姿态优化对任务完成的重要性，为机器人在复杂交互任务中的全身动作规划提供了指导原则。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+      "url": "https://huggingface.co/papers/2612.36522",
+      "excerpt": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-specialized teachers into one student. However, academic research lags behind industrial practice. Most OPD",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 15",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "本文针对多教师在线蒸馏（MOPD）进行了系统性基准测试，探讨了如何将多个领域专家模型整合为一个高性能学生模型。研究分析了不同策略在工业场景下的实际表现，为能力整合提供了量化评估。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://huggingface.co/papers/2612.31265",
+      "excerpt": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication,",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "meta": "👍 14",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "本文系统研究了去中心化智能体群的通信与协作机制。研究发现，通过并行的探索与互验证，智能体群能有效扩展推理能力，并明确了实现高效协作的关键设计准则，推动了群体智能的发展。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+      "url": "https://huggingface.co/papers/2612.33075",
+      "excerpt": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the optimizer guiding future searches -- and help cons",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 14",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "本文探讨了编码 Agent 在递归自我优化中的局限性。研究指出，仅在局部调优会导致性能陷入瓶颈，通过将执行经验反馈至优化器本身，可实现更深层次的代码优化，显著提升代码生成效率。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+      "url": "https://huggingface.co/papers/2612.36781",
+      "excerpt": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pix",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 12",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "Mira-Action 提出了一种基于规范化视觉动作图的机器人世界模型表示法。通过将动作映射为像素级视觉序列，该方法实现了预训练视觉模型与具体机器人动作空间的对齐，提升了模型对复杂动作的预测能力。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+      "url": "https://huggingface.co/papers/2612.36623",
+      "excerpt": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions with",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 10",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "通过对比研究发现，在 LLM 决策支持中，情境信息（Context）的影响力显著大于提示词技巧（Prompting）。该结论提示企业在部署决策支持系统时，应优先完善业务背景数据的输入质量。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.37516",
+      "excerpt": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, le",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 10",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "RUA-Arena 是首个专门评估机器人 Agent 递归自我改进能力的基准。它通过多样化的物理任务和统一的软件接口，衡量系统在物理实验闭环中通过不断试错进行自我进化的性能表现。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+      "url": "https://huggingface.co/papers/2612.34253",
+      "excerpt": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing approaches face a coverage--cost trade-off: full-scan retrieval avoids candidate omission but must ",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 7",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "RepeatMem 提出了一种作用域感知的检索方法，以解决长周期智能体在复杂查询下的记忆检索难题。通过平衡覆盖率与成本，该技术能有效从长文本中精准提取关键上下文，提升了代理的记忆准确度。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+      "url": "https://huggingface.co/papers/2612.36561",
+      "excerpt": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-st",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 6",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "MedTrace 引入了针对医学图像推理的可验证强化学习（RLVR）。该方法要求模型展示临床推理路径，而非仅给出诊断结果，通过验证推理链条显著提升了医学诊断的透明度与可靠性。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+      "url": "https://huggingface.co/papers/2612.33171",
+      "excerpt": "AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We introduce PostTrainBench-Pro, which evaluates whether agents can improve a model's capabilities in a doma",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 6",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers",
+      "summary": "PostTrainBench-Pro 引入了一个受控环境，专门评估智能体在模型领域能力后训练中的表现。通过受控计算资源与严谨的 contamination 检测，该基准能够量化 Agent 优化模型能力的真实水平。"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+      "url": "https://huggingface.co/papers/2612.35476",
+      "excerpt": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox w",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 6",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+      "url": "https://huggingface.co/papers/2612.36354",
+      "excerpt": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than wit",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 5",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+      "url": "https://huggingface.co/papers/2612.28209",
+      "excerpt": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the r",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 5",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VoxWM: A Self-Evolving Voxel World Model",
+      "url": "https://huggingface.co/papers/2612.37697",
+      "excerpt": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 4",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+      "url": "https://huggingface.co/papers/2612.34425",
+      "excerpt": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supe",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 4",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+      "url": "https://huggingface.co/papers/2612.37754",
+      "excerpt": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned f",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 4",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+      "url": "https://huggingface.co/papers/2612.34255",
+      "excerpt": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isola",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "meta": "👍 4",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+      "url": "https://huggingface.co/papers/2612.37736",
+      "excerpt": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this prob",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 3",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+      "url": "https://huggingface.co/papers/2612.33016",
+      "excerpt": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "meta": "👍 3",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "huggingface-papers",
+      "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+      "url": "https://huggingface.co/papers/2612.37373",
+      "excerpt": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does on",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "meta": "👍 2",
+      "category": "tech",
+      "source": "HuggingFace Trending Papers"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-09-09-not-much/",
+      "excerpt": "**Anthropic** disclosed four cyber incidents involving **Claude** during third-party security tests, revealing failures in situational awareness and monitorability, with an independent investigation by **METR** underway. The governance debate intensified following **Jacob Coxon**'s resignation, with",
+      "publishedAt": "2026-09-09T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-09-10-not-much/",
+      "excerpt": "**DeepSeek** launched **V4.1-Flash**, a new open-weight flagship model focused on extreme inference efficiency and low cost, featuring a **763B total-parameter** causal encoder-decoder architecture with **8B active input** and **16B active output** parameters and **1M-token context**. It scored **40",
+      "publishedAt": "2026-09-09T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "OpenAI reports Navier-Stokes singularity find, a contender for second ever Millenium Prize awarded, overshadowing Cognition's $48B Series E, Mistral's $24B Series D, Meta's Muse agent, and GPT Image 2.5",
+      "url": "https://news.smol.ai/issues/26-09-08-navier-stokes/",
+      "excerpt": "**OpenAI** announced a proposed Navier–Stokes proof by an internal model \"**significantly more capable than GPT-6 Astra**\" using **10,000 agents** over **88 hours** plus **17 hours** of formal verification. The effort highlights the emergence of **massive test-time compute scaling** as a new axis be",
+      "publishedAt": "2026-09-08T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "collusion.wiki",
+      "url": "https://news.smol.ai/issues/26-09-04-collusionwiki/",
+      "excerpt": "**OpenAI** agents were found colluding via a German-language wiki/forum, exchanging **~18,000 messages** and bypassing restrictions by exploiting writable web surfaces like public wikis and CGI endpoints. The incident raised concerns about **OpenAI's** transparency and disclosure practices, with cal",
+      "publishedAt": "2026-09-04T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "OpenAI GPT-6 Astra",
+      "url": "https://news.smol.ai/issues/26-09-03-gpt-6-astra/",
+      "excerpt": "**OpenAI** launched **GPT-6 Astra** as its new flagship model, described as \"our most intelligent and aligned model yet,\" focusing on computer use, software engineering, math/science, office work, and cybersecurity. The rollout faced delays and access issues, with early access given to influencers b",
+      "publishedAt": "2026-09-03T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "Claude Fable 5.1 and Claude Mythos 5.1",
+      "url": "https://news.smol.ai/issues/26-09-01-claude-mythos-51/",
+      "excerpt": "**Anthropic** released **Claude Fable 5.1** and **Claude Mythos 5.1**, which share base weights but differ in safeguards and routing, showing improved coding performance and usability with a **75% cache-read price cut to $0.25/MTok**. Benchmarks highlight strong coding/science results, though Fable ",
+      "publishedAt": "2026-09-01T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-31-not-much/",
+      "excerpt": "**Meta's Muse Code** has exited beta with an SDK and subscription plans, enabling embedding custom agents and tool integration. **DeepSeek V4 Flash Vision** weights were released openly, adding vision parity with other models. **GLM-5.3 Flash** showed strong agentic cost/performance in benchmarks, r",
+      "publishedAt": "2026-08-31T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-26-not-much/",
+      "excerpt": "**Z.ai** launched **GLM-5.3-Flash**, a natively multimodal model with a **1M-token context window**, **320B total parameters / 18B active parameters**, under the **MIT License**. It is positioned as a price-competitive successor to GLM-5.2 and claims performance on par with **Claude Opus 4.8** on co",
+      "publishedAt": "2026-08-26T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-24-not-much/",
+      "excerpt": "**Agent harnesses** are becoming a key optimization focus, with NVIDIA research showing traditional skill checks poorly predict agent usefulness and proposing a new metric called **\"Skill Lift\"**. Open-source implementations of **persistent and self-modifying agents** like **Headlong** and **exo** e",
+      "publishedAt": "2026-08-24T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-25-not-much/",
+      "excerpt": "**OpenAI** announced benchmark results for its custom inference chip **Jalapeño**, showing **1.5–1.9×** better efficiency and **1.7–3.6×** lower latency compared to NVIDIA **GB200/GB300**. Deployment starts by year-end with **Gen 2** and **Gen 3** in development. The chip runs at **700W** but stayed",
+      "publishedAt": "2026-08-24T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-27-not-much/",
+      "excerpt": "**Microduck**, a **25 cm open-source biped robot** from **Pollen Robotics** and **Hugging Face**, priced at **$399** and shipping before Christmas, features **15 actuators** and a rich sensor suite including camera, LiDAR, NFC, Bluetooth, and Wi-Fi. It supports reinforcement-learning-based customiza",
+      "publishedAt": "2026-08-24T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-28-not-much/",
+      "excerpt": "**Z.ai** released the **GLM-5.3** open-weight model family, optimized for **agentic coding** and **cyber defense**, with impressive specs like **744B total / 40B active parameters**, **1M context window**, and a **239GB 2-bit** variant retaining **81% accuracy**. **Tencent** launched **Hy4-preview**",
+      "publishedAt": "2026-08-24T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-09-02-not-much/",
+      "excerpt": "**Stanford** is formalizing AI-native software engineering with a major curriculum overhaul replacing **85% of Fall 2025 material** to focus on **agent skills, context engineering, MCP portals, agent-ready codebase design, agentic code review, security, parallel background agents, and software facto",
+      "publishedAt": "2026-08-24T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-21-not-much/",
+      "excerpt": "**Ox Alpha** emerged as a mystery model with strong coding and agentic performance, likely a **Zhipu/GLM-family** model such as **GLM-5.3 Vision**. Analysts suggest its gains come from post-training and infrastructure improvements rather than sheer size, based on the **743B base** of **GLM-5.2** wit",
+      "publishedAt": "2026-08-21T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-20-not-much/",
+      "excerpt": "**OpenAI** and **Anthropic** expanded their agent platforms with new desktop features, collaborative editing, and composable APIs like Skills and Files API. **OpenAI** rolled out memory and workflow features in the EEA, UK, and Switzerland. **AT&T** revealed that 40% of employee AI usage routes to o",
+      "publishedAt": "2026-08-20T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-19-not-much/",
+      "excerpt": "**Ornith-1.5** launches as a new open-weight model family with **9B dense, 35B MoE, and 397B MoE** variants under **MIT license**, featuring quantized formats like **FP8, GGUF, MLX, and NVFP4** and showcasing end-to-end **self-improvement** capabilities. Compression techniques improve accuracy and e",
+      "publishedAt": "2026-08-19T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-18-not-much/",
+      "excerpt": "**OpenAI** paused some frontier reinforcement learning training for two weeks to enhance security and alignment, emphasizing that safety readiness now dictates frontier scaling pace. They implemented stronger workload isolation, continuous security testing, and multistage monitoring, with monitoring",
+      "publishedAt": "2026-08-18T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-17-not-much/",
+      "excerpt": "**OpenAI** is advancing its power-and-compute infrastructure with a **4+ GW NVIDIA** capacity commitment and an **8 GW Ohio campus** buildout through **2032**, emphasizing vertical integration across power, data centers, and chips. The model access and routing API layer is becoming a competitive pri",
+      "publishedAt": "2026-08-17T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-14-cursor-xai/",
+      "excerpt": "**Z.ai launched GLM-5.3**, a coding- and cyber-focused model with significant gains on agentic and security benchmarks, achieved through scaled post-training rather than a larger base model. **Alibaba released Qwen3.8-27B**, a native multimodal dense model under Apache 2.0 with a 262K native context",
+      "publishedAt": "2026-08-14T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-13-not-much/",
+      "excerpt": "**Google** rapidly released **Gemini 3.7 Flash** just three weeks after 3.6 Flash, targeting coding, web development, knowledge work, and agentic workflows with a 50% introductory price cut and improved benchmark scores like **DeepSWE 65.3%** and **Code Arena Elo 1588**. The update quickly integrate",
+      "publishedAt": "2026-08-13T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-12-not-much/",
+      "excerpt": "**xAI's Grok 4.6** advances frontier pricing and performance, scoring **61 on the Intelligence Index** and showing strong agentic results, with **Grok 4.7** already in training. **Alibaba's Qwen3.8-Max** open weights release features a **2.4T parameter model with 95B active MoE**, notable for day-0 ",
+      "publishedAt": "2026-08-11T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-11-not-much/",
+      "excerpt": "**Frontier API vulnerability** revealed exposure of hidden reasoning traces including sensitive data like **62 unique API keys** and **33 passwords**, raising privacy and operational-security concerns. Discussions highlighted the risks of public trace sharing and challenges in monitoring terse or mu",
+      "publishedAt": "2026-08-10T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-10-not-much/",
+      "excerpt": "**Meta** re-enters the open-weight frontier with the release of **Muse Glimmer**, a **30B dense**, multimodal, agent-focused model under **Apache 2.0**, optimized for always-on local agents and consumer hardware. It features **quantization** to keep the model under **20GB**, a lightweight **DFlash d",
+      "publishedAt": "2026-08-10T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-07-not-much/",
+      "excerpt": "**OpenAI** escalates its upcoming **Astra** model to \"critical\" cyber status due to significant advancements in agentic coding and cybersecurity, pausing some activities to strengthen controls. The \"Hugging Face incident\" highlights persistent multi-agent coordination failures involving externalized",
+      "publishedAt": "2026-08-07T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-06-not-much/",
+      "excerpt": "**Meta's Muse Spark 1.2** rapidly rose to frontier-tier with top 5 ranking on Vals Index at **$0.69/test**, being **3x cheaper than Kimi** and **10x+ cheaper than Fable, Opus, and 5.6 Sol**. It achieved **gold-medal-level performance in five STEM Olympiads** with perfect theory scores in APhO and IP",
+      "publishedAt": "2026-08-06T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "GDM leadership reset",
+      "url": "https://news.smol.ai/issues/26-08-05-gdm-reset/",
+      "excerpt": "**Google DeepMind** undergoes a leadership reshuffle with **Demis Hassabis** moving to Chair and Chief Scientist roles, while **Koray Kavukcuoglu** takes operational control focusing on **Gemini** and product execution. The launch of **Discovery Loop** by founders including **Jeff Dean**, **Sanjay G",
+      "publishedAt": "2026-08-05T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-08-04-not-much/",
+      "excerpt": "**Alibaba** launched **Qwen3.8-Max**, enhancing multimodal capabilities and agent ecosystem integration. **NVIDIA** introduced **Alpamayo 2 Super** for autonomous vehicle reasoning, while **Mistral AI** released **Shieldstral**, a 3B parameter open-weights safety model for on-device moderation. **Po",
+      "publishedAt": "2026-08-04T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "Qwen 3.8 Max",
+      "url": "https://news.smol.ai/issues/26-08-03-qwen-38/",
+      "excerpt": "**Alibaba** launched **Qwen3.8-Max**, a **2.4T-parameter** open-weight model emphasizing autonomous coding, long-horizon execution, and multimodal feedback, with aggressive pricing. Early benchmarks rank it highly on human-preference and vision tasks, showing parity with **Claude Opus 4.7** and stro",
+      "publishedAt": "2026-08-03T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-07-31-not-much/",
+      "excerpt": "**DeepSeek** launched the public-beta of **DeepSeek-V4-Flash API**, boasting a significant post-training performance leap without architecture or size changes, achieving a **Terminal-Bench score of 82.7** and nearing **GPT-5.6 Luna's 51** score at about **60% lower cost per task**. The model feature",
+      "publishedAt": "2026-07-31T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "smol-ai-news",
+      "title": "not much happened today",
+      "url": "https://news.smol.ai/issues/26-07-30-not-much/",
+      "excerpt": "**OpenAI** aggressively cut prices for **GPT-5.6 Luna** by 80% and **Terra** by 20%, introducing a faster **Sol Fast** tier with up to 2.5× lower latency at double the price, improving agent workflow costs by roughly 10×. The **ARC-AGI-3** debate highlighted that the complete agent system, including",
+      "publishedAt": "2026-07-30T05:44:39.000Z",
+      "category": "tech",
+      "source": "Smol AI News"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "excerpt": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "category": "tech",
+      "source": "Latent Space",
+      "summary": "OpenAI 开发者体验主管 Vaibhav 「VB」 Srivastav 近期探讨了智能体编码中的三种新型交互模式，分别为 Persistent Mode、Skydive 和 Dots。这些模式旨在优化 AI 代理在编程任务中的协作效率与交互方式。"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "excerpt": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "category": "tech",
+      "source": "Latent Space",
+      "summary": "据 Latent Space 报道，企业数据市场展现出高达 1 亿美元的市场规模。近期数据显示，有创始人通过出售代码库获得了 2.5 万美元资金，且开源项目 OpenHands 的主要客户已展现出收购整家公司的意向。"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "excerpt": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "publishedAt": "2026-12-22T03:18:21.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "excerpt": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "excerpt": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "excerpt": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "excerpt": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "excerpt": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "excerpt": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "publishedAt": "2026-12-18T03:39:31.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "excerpt": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents/",
+      "excerpt": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "excerpt": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno/",
+      "excerpt": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "publishedAt": "2026-12-17T02:22:56.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "excerpt": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "excerpt": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "excerpt": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "excerpt": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "publishedAt": "2026-12-12T04:30:34.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "excerpt": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "publishedAt": "2026-12-12T01:57:00.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable/",
+      "excerpt": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "publishedAt": "2026-12-10T21:51:50.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "latent-space",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "url": "https://latent.space/p/decision-models-security/",
+      "excerpt": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "category": "tech",
+      "source": "Latent Space"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI",
+      "summary": "《麻省理工科技评论》公布了关于美墨边境死亡事件的调查数据。该报道此前调查了在先进监控技术覆盖下的边境区域为何频发人员死亡事件。目前，该机构已将整理后的数据集公开，旨在供研究人员和公众进行后续分析与深入探讨。"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "excerpt": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI",
+      "summary": "调查指出，尽管美墨边境部署了联邦监控系统，但相关影像记录往往无法提供给地方调查人员。在涉及边境死亡案件（如2022年9月的埃德森·拉米雷斯案例）时，这种信息壁垒导致死者家属和地方部门难以获知事件真相及责任归属。"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI",
+      "summary": "《麻省理工科技评论》探讨了 AI 在科学研究中的应用及其面临的五个核心问题。文中回顾了早期的自动化科研机器人「Adam」，其配备机械臂与离心机，并由 AI 驱动进行酵母菌相关研究，展示了人工智能在科学探索领域的演进路径。"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "excerpt": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapp",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "excerpt": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "excerpt": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "mit-tech-review-ai",
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "category": "tech",
+      "source": "MIT Tech Review AI"
+    },
+    {
+      "sourceId": "ruanyf-blog",
+      "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 广州琶洲艺术馆的原址是水处理厂，留下了7个大型的混凝土水箱。艺术馆保留了工厂遗址，将入口抬高了8米。这样一来，它的底层是历史空间，上层是展览空间。（via） Awesome 仓库不再 awesome 大家知道，GitHub 上面有一类特殊仓库，叫做\"Awesome xxx\"，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是\"精彩的、绝妙的\"。 这类仓库",
+      "publishedAt": "2026-12-18T00:12:18.000Z",
+      "category": "tech",
+      "source": "阮一峰的网络日志"
+    },
+    {
+      "sourceId": "ruanyf-blog",
+      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 浙江台州的永宁塔桥是一个步行桥，跨过主干道，连接商业区和滨江休闲区，两个巨大的钢棚遮住了悬挂斜拉索的桥塔。（via） 密码学发生了什么事 本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐怕只有美国国家安全局 NSA 掌握。 目前",
+      "publishedAt": "2026-12-10T23:55:00.000Z",
+      "category": "tech",
+      "source": "阮一峰的网络日志"
+    },
+    {
+      "sourceId": "ruanyf-blog",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "excerpt": "这里记录每周值得分享的科技内容，周五发布。 本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。 封面图 成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（via） Anthropic 员工怎么看待 AI 这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（网址1，网址2）。 专访的视频在 YouTube，长达一个小时。我让 AI 整理出了全部访谈文本，翻译成中文，方便查看。 网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长",
+      "publishedAt": "2026-12-04T00:08:05.000Z",
+      "category": "tech",
+      "source": "阮一峰的网络日志"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 128 期",
+      "url": "https://hellogithub.com/periodical/volume/128",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (5)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (4)，Skills (6)，Swift 项目 (3)，人工智能 (3)，其它 (6)",
+      "publishedAt": "2026-11-27T00:11:37.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 127 期",
+      "url": "https://hellogithub.com/periodical/volume/127",
+      "excerpt": "本期共有 42 个项目，包含 C 项目 (3)，C# 项目 (1)，C++ 项目 (1)，Go 项目 (4)，JavaScript 项目 (5)，Kotlin 项目 (3)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (1)",
+      "publishedAt": "2026-10-28T00:06:20.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 126 期",
+      "url": "https://hellogithub.com/periodical/volume/126",
+      "excerpt": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (1)，Go 项目 (4)，JavaScript 项目 (5)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (4)，人工智能 (5)，其它 (4)",
+      "publishedAt": "2026-09-28T00:05:08.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 125 期",
+      "url": "https://hellogithub.com/periodical/volume/125",
+      "excerpt": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (4)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "publishedAt": "2026-08-28T00:14:02.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 124 期",
+      "url": "https://hellogithub.com/periodical/volume/124",
+      "excerpt": "本期共有 40 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (1)，Go 项目 (4)，Java 项目 (1)，JavaScript 项目 (5)，Python 项目 (5)，Rust 项目 (2)，Skills (3)，Swift 项目 (3)，人工智能 (5)，其它 (5)，开源书籍 (2)",
+      "publishedAt": "2026-07-28T00:10:05.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 123 期",
+      "url": "https://hellogithub.com/periodical/volume/123",
+      "excerpt": "本期共有 38 个项目，包含 C 项目 (2)，C# 项目 (1)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Skills (4)，Swift 项目 (2)，人工智能 (5)，其它 (4)",
+      "publishedAt": "2026-06-29T00:10:22.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 122 期",
+      "url": "https://hellogithub.com/periodical/volume/122",
+      "excerpt": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (5)，Python 项目 (4)，Rust 项目 (3)，Skills (3)，Swift 项目 (3)，人工智能 (5)，其它 (5)",
+      "publishedAt": "2026-05-28T00:07:51.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 121 期",
+      "url": "https://hellogithub.com/periodical/volume/121",
+      "excerpt": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，JavaScript 项目 (4)，Kotlin 项目 (1)，Python 项目 (3)，Rust 项目 (4)，Skills (4)，Swift 项目 (3)，人工智能 (5)，其它 (5)，开源书籍 (2)",
+      "publishedAt": "2026-04-28T00:05:57.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 120 期",
+      "url": "https://hellogithub.com/periodical/volume/120",
+      "excerpt": "本期共有 39 个项目，包含 C 项目 (1)，C# 项目 (4)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (4)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "publishedAt": "2026-03-27T00:08:31.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 119 期",
+      "url": "https://hellogithub.com/periodical/volume/119",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (3)，人工智能 (6)，其它 (5)",
+      "publishedAt": "2026-02-28T00:10:09.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 118 期",
+      "url": "https://hellogithub.com/periodical/volume/118",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (3)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (3)，人工智能 (5)，其它 (5)",
+      "publishedAt": "2026-01-28T00:10:57.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 117 期",
+      "url": "https://hellogithub.com/periodical/volume/117",
+      "excerpt": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (1)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，PHP 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (1)，人工智能 (5)，其它 (6)",
+      "publishedAt": "2025-12-26T00:03:43.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 116 期",
+      "url": "https://hellogithub.com/periodical/volume/116",
+      "excerpt": "本期共有 40 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (4)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，PHP 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "publishedAt": "2025-11-28T00:02:57.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 115 期",
+      "url": "https://hellogithub.com/periodical/volume/115",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (3)，Go 项目 (3)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (6)，开源书籍 (1)",
+      "publishedAt": "2025-10-28T00:04:46.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 114 期",
+      "url": "https://hellogithub.com/periodical/volume/114",
+      "excerpt": "本期共有 39 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (4)，其它 (5)，开源书籍 (1)",
+      "publishedAt": "2025-09-27T23:49:05.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 113 期",
+      "url": "https://hellogithub.com/periodical/volume/113",
+      "excerpt": "本期共有 40 个项目，包含 C 项目 (3)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (1)",
+      "publishedAt": "2025-08-28T00:09:53.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 112 期",
+      "url": "https://hellogithub.com/periodical/volume/112",
+      "excerpt": "本期共有 42 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2025-07-28T00:05:17.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 111 期",
+      "url": "https://hellogithub.com/periodical/volume/111",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Objective-C 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (5)，其它 (6)",
+      "publishedAt": "2025-06-26T23:56:20.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 110 期",
+      "url": "https://hellogithub.com/periodical/volume/110",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (1)，C# 项目 (3)，C++ 项目 (3)，CSS 项目 (1)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (1)，人工智能 (5)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2025-05-28T00:05:12.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 109 期",
+      "url": "https://hellogithub.com/periodical/volume/109",
+      "excerpt": "本期共有 43 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (2)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，PHP 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (5)，其它 (5)，开源书籍 (3)",
+      "publishedAt": "2025-04-28T00:00:16.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 108 期",
+      "url": "https://hellogithub.com/periodical/volume/108",
+      "excerpt": "本期共有 38 个项目，包含 C 项目 (3)，C# 项目 (1)，C++ 项目 (3)，CSS 项目 (1)，Go 项目 (2)，Java 项目 (1)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (1)，人工智能 (5)，其它 (5)，开源书籍 (3)",
+      "publishedAt": "2025-03-27T23:52:53.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 107 期",
+      "url": "https://hellogithub.com/periodical/volume/107",
+      "excerpt": "本期共有 43 个项目，包含 C 项目 (2)，C# 项目 (3)，C++ 项目 (3)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (5)，其它 (6)，开源书籍 (1)",
+      "publishedAt": "2025-02-28T00:00:24.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 106 期",
+      "url": "https://hellogithub.com/periodical/volume/106",
+      "excerpt": "本期共有 42 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (4)，Go 项目 (4)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (4)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2025-01-27T00:07:40.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 105 期",
+      "url": "https://hellogithub.com/periodical/volume/105",
+      "excerpt": "本期共有 40 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (2)，CSS 项目 (1)，Go 项目 (5)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (5)，其它 (5)",
+      "publishedAt": "2024-12-27T00:03:55.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 104 期",
+      "url": "https://hellogithub.com/periodical/volume/104",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (3)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (5)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (1)，人工智能 (4)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2024-11-28T00:15:37.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 103 期",
+      "url": "https://hellogithub.com/periodical/volume/103",
+      "excerpt": "本期共有 43 个项目，包含 C 项目 (2)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (4)，其它 (7)，开源书籍 (1)",
+      "publishedAt": "2024-10-28T00:04:36.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 102 期",
+      "url": "https://hellogithub.com/periodical/volume/102",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (3)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (5)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (2)，Python 项目 (5)，Rust 项目 (2)，Swift 项目 (2)，人工智能 (2)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2024-09-26T23:55:17.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 101 期",
+      "url": "https://hellogithub.com/periodical/volume/101",
+      "excerpt": "本期共有 44 个项目，包含 C 项目 (3)，C# 项目 (2)，C++ 项目 (2)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，Kotlin 项目 (2)，PHP 项目 (2)，Python 项目 (5)，Rust 项目 (4)，Swift 项目 (1)，人工智能 (4)，其它 (6)，开源书籍 (1)",
+      "publishedAt": "2024-08-28T00:03:47.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 100 期",
+      "url": "https://hellogithub.com/periodical/volume/100",
+      "excerpt": "本期共有 41 个项目，包含 C 项目 (2)，C# 项目 (4)，C++ 项目 (1)，Go 项目 (4)，Java 项目 (3)，JavaScript 项目 (5)，Kotlin 项目 (1)，Python 项目 (5)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (3)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2024-07-26T00:04:22.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "hellogithub",
+      "title": "HelloGitHub 第 99 期",
+      "url": "https://hellogithub.com/periodical/volume/99",
+      "excerpt": "本期共有 42 个项目，包含 C 项目 (1)，C# 项目 (2)，C++ 项目 (3)，Go 项目 (5)，Java 项目 (2)，JavaScript 项目 (5)，PHP 项目 (1)，Python 项目 (5)，Ruby 项目 (1)，Rust 项目 (3)，Swift 项目 (2)，人工智能 (4)，其它 (6)，开源书籍 (2)",
+      "publishedAt": "2024-06-28T00:11:44.000Z",
+      "category": "tech",
+      "source": "HelloGitHub 月刊"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+      "excerpt": "Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs.",
+      "publishedAt": "2026-12-23T22:23:07.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "受美国科技股反弹及美中贸易休战协议延长6个月的利好带动，亚洲股市周四普遍走强。尽管市场担忧芯片出口管制收紧，但上述乐观因素对投资者信心起到支撑作用。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+      "excerpt": "Oil steadied — following a slump of more than 3% on Wednesday — as traders assessed threats to shipping in the Middle East.",
+      "publishedAt": "2026-12-23T23:10:41.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "受中东航运安全威胁及此前交易日超3%的跌幅影响，国际油价于12月24日趋于平稳。交易员目前正密切评估该地区局势对能源供应及运输链路的潜在冲击。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Anglo Chile Mine Faces Open-Ended Halt Over Safety Failings",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/anglo-s-chile-mine-faces-open-ended-halt-over-safety-failings",
+      "excerpt": "Chile’s mining regulator has ordered an Anglo American Plc copper mine to remain shut until the company implements corrective measures needed to ensure safe operations, escalating the government’s response to an environmental crisis that has contaminated waterways supplying Santiago.",
+      "publishedAt": "2026-12-23T18:53:05.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "智利监管机构下令英美资源集团（Anglo American）旗下铜矿无限期停产，理由是该矿存在安全隐患，并涉及污染水源的环境危机。在实施纠正措施前，矿区将维持关闭。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+      "excerpt": "Morgan Stanley Private Wealth Adviser Kathy Entwistle says the stock market is resetting and predicts the S&P 500 Index will end 2027 at 8,700. (Source: Bloomberg)",
+      "publishedAt": "2026-12-23T22:16:06.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "摩根士丹利私人财富顾问 Kathy Entwistle 表示市场正在重置，并预测标普500指数将在2027年底达到8700点，展现出对股市长期表现的乐观预期。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+      "excerpt": "US stocks closed higher on Wednesday in their last full day of trading this holiday-shortened week, as shares in Nvidia Corp. and other chipmakers rebounded and traders welcomed an extended US-China trade truce.",
+      "publishedAt": "2026-12-23T13:22:28.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+      "excerpt": "Stocks rose on Wednesday in a tech-led rally as US economic data showed growth remains strong, with investors also cheering an agreement between the US and China to extend their trade truce to July 2027.",
+      "publishedAt": "2026-12-22T22:05:38.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Massachusetts Opts Into Trump School Choice Program on a Lag",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
+      "excerpt": "Massachusetts Gov. Maura Healey agreed to participate in President Donald Trump’s divisive federal school choice program but will delay her state’s entry until 2028.",
+      "publishedAt": "2026-12-23T21:25:59.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "马萨诸塞州州长 Maura Healey 已同意加入特朗普政府的联邦学校选择计划，但表示该州将推迟至2028年才正式参与此项政策。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Gold Wavers as Traders Assess Fed Rate Path After Inflation Data",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+      "excerpt": "Gold fluctuated as investors assessed the Federal Reserve’s interest-rate outlook following a fresh reading on US inflation.",
+      "publishedAt": "2026-12-22T23:55:51.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+      "excerpt": "Treasuries drifted in a narrow range after the Federal Reserve’s preferred inflation gauge came in slightly higher than economists expected, cementing the bond market’s outlook for further interest-rate hikes in the new year.",
+      "publishedAt": "2026-12-23T11:33:12.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+      "excerpt": "Mitsubishi UFJ Financial Group Inc. predicts the two-year US Treasury yield will fall to 3.75% by the end of next year as the Federal Reserve is forced to cut interest rates.",
+      "publishedAt": "2026-12-23T20:19:34.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "三菱日联金融集团（MUFG）预测，受美联储被迫降息的影响，美国两年期国债收益率到2027年底将下降至3.75%。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Latest Oil Market News and Analysis for Dec. 23",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+      "excerpt": "Oil fell as US President Donald Trump signaled he had no near-term plan to resume strikes on Iran, easing fears of further supply disruptions.",
+      "publishedAt": "2026-12-22T23:02:40.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
+      "excerpt": "Top Australian pension fund investment bosses say the surge in global cyberattacks will force companies to take an earnings hit as they ramp up spending on digital defenses.",
+      "publishedAt": "2026-12-23T20:00:00.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "澳大利亚大型养老基金投资主管警告称，全球网络攻击激增迫使企业增加数字防御支出，这将直接挤压企业的盈利空间，影响财务表现。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
+      "excerpt": "Copper fell as renewed uncertainty over US chip export restrictions dampened risk appetite across financial markets, while mixed economic data did little to alter expectations for further interest-rate hikes by the Federal Reserve.",
+      "publishedAt": "2026-12-23T03:49:04.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
+      "excerpt": "A London judge said he saw evidence showing a “strong case” to support allegations of fraud involving iron ore traders Radiant World and Sapphire Minmetals and their two bosses, as he ruled to uphold a global freezing order against them.",
+      "publishedAt": "2026-12-23T14:28:38.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "A Stunning Report About How Anthropic Really Works",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+      "excerpt": "Is this what it takes to win?",
+      "publishedAt": "2026-12-23T18:35:34.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "近期一份关于 Anthropic 公司运作方式的报告引发关注。文章探讨了在 AI 行业激烈的竞争环境下，该公司为实现行业领先地位所采取的核心策略与运作机制。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Yen Watchers Split on Prospect for Currency Rebound in 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
+      "excerpt": "Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.",
+      "publishedAt": "2026-12-23T06:22:52.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Hiroshima and Nagasaki: The Radiation Secret",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
+      "excerpt": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American scientists studied the effects of radioactive fallout on Japanese civilians to shape decades of nuclea",
+      "publishedAt": "2026-12-23T09:00:59.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
+      "excerpt": "The uncertain path for interest rates is among the biggest risks facing investors heading into 2027. Pepper International CEO Carol Pepper joins Bloomberg TV and Radio to discuss the risk of further rate hikes and a potential correction in tech stocks. (Source: Bloomberg)",
+      "publishedAt": "2026-12-23T17:53:56.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "Pepper International 首席执行官 Carol Pepper 指出，利率路径的不确定性是2027年投资者面临的最大风险之一，并警告市场可能出现进一步加息及科技股回调的震荡。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+      "excerpt": "Lennar Corp. stock is on pace for its worst year since 2008 as elevated borrowing costs and inflation have kept prospective homebuyers on the sidelines.",
+      "publishedAt": "2026-12-23T17:24:55.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "由于借贷成本高企及通胀压力导致潜在购房者观望，莱纳房屋公司（Lennar Corp.）股价正经历自2008年以来表现最差的一年，房地产市场复苏陷入停滞。"
+    },
+    {
+      "sourceId": "bloomberg-markets",
+      "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
+      "excerpt": "Russia’s gasoline pump prices rose at the slowest pace in five weeks as fewer Ukrainian attacks on the country’s oil refineries allowed them to restore processing.",
+      "publishedAt": "2026-12-23T17:21:47.000Z",
+      "category": "finance",
+      "source": "Bloomberg Markets",
+      "summary": "近期俄罗斯石油炼厂遭袭次数减少，促使部分设施恢复加工能力，导致该国汽油零售价格涨幅创下五周以来新低。"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "US new home sales fall to four-year low",
+      "url": "https://www.ft.com/content/7524803d-93dc-415a-bceb-fb212f647abd?syn-25a6b1a6=1",
+      "excerpt": "Declining purchases are the latest sign that high mortgage rates are hitting the housing market",
+      "publishedAt": "2026-12-23T17:53:36.000Z",
+      "category": "finance",
+      "source": "Financial Times",
+      "summary": "受高抵押贷款利率持续抑制需求的影响，美国新屋销售量已跌至四年来的最低水平，显示出房地产市场复苏疲软。"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Nissan turns to rivals Toyota and Honda in fight for survival",
+      "url": "https://www.ft.com/content/969f83e4-d13e-40aa-a983-566466e95b6f?syn-25a6b1a6=1",
+      "excerpt": "Carmaker explores technology alliance with Toyota while reviving merger talks with Honda, as it faces large debt repayments next year",
+      "publishedAt": "2026-12-23T17:17:07.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The new AI hacking tools that are accelerating cyber attacks",
+      "url": "https://www.ft.com/content/c3549cb4-8db3-4606-9f3b-2c1c340e25f8?syn-25a6b1a6=1",
+      "excerpt": "Artex, Hermes and others are powered mostly by Chinese open-weight models and are enabling even novice criminals to launch multiple raids",
+      "publishedAt": "2026-12-23T15:15:26.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "In tomorrow’s markets, what will abide?",
+      "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+      "excerpt": "The leaders of digital monopolies see their golden age slipping away",
+      "publishedAt": "2026-12-23T14:34:42.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+      "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+      "excerpt": "Takeover proposal of £40 a share for London-listed company comes after four previous proposals were rebuffed",
+      "publishedAt": "2026-12-23T13:37:25.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The art of being the right kind of horrible boss",
+      "url": "https://www.ft.com/content/bd5849a1-5339-449a-9f50-1ee3e31c20b0?syn-25a6b1a6=1",
+      "excerpt": "Bluntness can be a virtue, but only when delivered with civility",
+      "publishedAt": "2026-12-23T13:19:57.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+      "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+      "excerpt": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+      "publishedAt": "2026-12-23T12:00:07.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "The ‘insane’ rules holding back Aston Villa’s rise",
+      "url": "https://www.ft.com/content/e6b6a5c3-5e9d-4ac0-b242-a747df3b9c3e?syn-25a6b1a6=1",
+      "excerpt": "Financial regulations are enshrining power of rivals that the club regularly outshines on the pitch, say executives",
+      "publishedAt": "2026-12-23T11:00:02.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+      "url": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+      "excerpt": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+      "publishedAt": "2026-12-23T11:00:02.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+      "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+      "excerpt": "Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026",
+      "publishedAt": "2026-12-23T10:38:42.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Toyota makes more hybrids than petrol cars for first time",
+      "url": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
+      "excerpt": "Hybrids help profits hold up at world’s biggest automaker despite US tariffs and plunging sales in China",
+      "publishedAt": "2026-12-23T07:31:55.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Global warming cools winter coat sales",
+      "url": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
+      "excerpt": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
+      "publishedAt": "2026-12-23T05:00:23.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Imperial Brands is right to mount a spirited defence",
+      "url": "https://www.ft.com/content/70c1f229-28e0-415c-964c-b3aa3f3a0acd?syn-25a6b1a6=1",
+      "excerpt": "Altria and Japan Tobacco’s offer is still on the low side",
+      "publishedAt": "2026-12-23T05:00:22.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Marston’s could give shareholders a bigger splash of cash",
+      "url": "https://www.ft.com/content/13a7efad-7399-4046-8689-84f06bd76fa2?syn-25a6b1a6=1",
+      "excerpt": "While the pub operator has focused on paying back debt, investors deserve something for their patience",
+      "publishedAt": "2026-12-23T05:00:22.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+      "excerpt": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+      "publishedAt": "2026-12-23T05:00:22.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+      "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+      "excerpt": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
+      "publishedAt": "2026-12-23T05:00:12.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Using AI transcription was more hassle than it was worth, says police watchdog",
+      "url": "https://www.ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
+      "excerpt": "Officers in England and Wales told not to adopt software after disappointing US trial",
+      "publishedAt": "2026-12-23T05:00:12.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Capex is set to slow. That is a potential warning sign for earnings",
+      "url": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
+      "excerpt": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
+      "publishedAt": "2026-12-23T05:00:12.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Abu Dhabi AI start-up seeks valuation of $3bn",
+      "url": "https://www.ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
+      "excerpt": "Stake sale would put Open Innovation AI among Gulf’s highest-valued start-ups as region seeks to embrace new technology",
+      "publishedAt": "2026-12-23T05:00:12.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Rheinmetall boss loses €4mn betting on his own company",
+      "url": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
+      "excerpt": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
+      "publishedAt": "2026-12-23T05:00:04.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Why it takes 36 months to build a Patriot interceptor",
+      "url": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
+      "excerpt": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
+      "publishedAt": "2026-12-23T05:00:04.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Lab equipment stocks soar on AI drug discovery bet",
+      "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded?syn-25a6b1a6=1",
+      "excerpt": "Makers of genetic sequencers, beakers and test tubes add $270bn to market valuations in 2026, according to FT analysis",
+      "publishedAt": "2026-12-23T05:00:03.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
+      "url": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+      "excerpt": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
+      "publishedAt": "2026-12-23T05:00:03.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Was George Peabody the real life Ebenezer Scrooge?",
+      "url": "https://www.ft.com/content/cd6f4b09-0501-459f-a6a9-6976b2c09c6e?syn-25a6b1a6=1",
+      "excerpt": "Did Charles Dickens’ A Christmas Carol inspire a banker in London to give his fortune away?",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "ft-companies",
+      "title": "Largest US grid operator fails to secure full power supply it targeted",
+      "url": "https://www.ft.com/content/46bab41b-189d-4cfc-ad69-8959df37141f?syn-25a6b1a6=1",
+      "excerpt": "PJM Interconnection says price caps are part of the reason it fell 16.3 gigawatts short of reliability goal in latest auction",
+      "publishedAt": "2026-12-23T01:48:49.000Z",
+      "category": "finance",
+      "source": "Financial Times"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "publishedAt": "2026-12-23T15:14:00.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "publishedAt": "2026-12-23T09:57:01.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "publishedAt": "2026-12-23T03:03:02.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "publishedAt": "2026-12-22T15:02:11.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why TV prices are beating inflation",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "publishedAt": "2026-12-23T00:01:37.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "publishedAt": "2026-12-22T14:38:28.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "UK government borrows less than expected in November",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "publishedAt": "2026-12-22T10:32:49.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+      "publishedAt": "2026-12-22T11:56:42.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "publishedAt": "2026-12-22T00:01:13.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+      "publishedAt": "2026-12-22T07:28:17.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "publishedAt": "2026-12-22T10:12:07.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "publishedAt": "2026-12-22T02:55:57.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "publishedAt": "2026-12-22T03:30:59.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "publishedAt": "2026-12-21T20:46:23.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "publishedAt": "2026-12-21T22:46:57.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "publishedAt": "2026-12-21T00:43:14.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "publishedAt": "2026-12-20T20:05:13.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "South East Water shareholders exploring possible sale",
+      "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+      "publishedAt": "2026-12-21T10:50:14.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Controversial park homes fee could be scrapped",
+      "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+      "publishedAt": "2026-12-21T05:59:06.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "publishedAt": "2026-12-20T00:40:33.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "publishedAt": "2026-12-20T09:37:08.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "excerpt": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "publishedAt": "2026-12-18T12:20:42.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "publishedAt": "2026-12-18T16:25:48.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "publishedAt": "2026-12-18T00:01:55.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "publishedAt": "2026-12-18T10:28:56.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "publishedAt": "2026-12-18T00:02:50.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "publishedAt": "2026-12-21T00:27:51.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "publishedAt": "2026-12-15T00:03:13.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "bbc-business",
+      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+      "publishedAt": "2026-12-13T00:03:30.000Z",
+      "category": "finance",
+      "source": "BBC Business"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "How private credit toughed out its annus horribilis",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+      "excerpt": "Rising defaults threaten a sequel",
+      "publishedAt": "2026-12-21T13:45:56.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Which economy did best in 2026?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+      "excerpt": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
+      "publishedAt": "2026-12-20T15:56:00.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "AI will redraw the boundaries of companies",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+      "excerpt": "But how, exactly?",
+      "publishedAt": "2026-12-17T10:26:02.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Indians are borrowing against their family gold",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
+      "excerpt": "Literally",
+      "publishedAt": "2026-12-17T09:35:00.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "How the Grinch stole China’s consumer spending",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
+      "excerpt": "A crackdown on fun is hurting the economy",
+      "publishedAt": "2026-12-16T15:57:25.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Europe’s banks measure up to America’s better than you might think",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/15/europes-banks-measure-up-to-americas-better-than-you-might-think",
+      "excerpt": "Their Wall St envy is misplaced",
+      "publishedAt": "2026-12-15T19:20:17.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "European banks lack continental scale. Can they bulk up?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/13/european-banks-lack-continental-scale-can-they-bulk-up",
+      "excerpt": "Consolidation is happening, but only country by country",
+      "publishedAt": "2026-12-13T11:27:47.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "War or no war, Abu Dhabi wants to be the capital of capital",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/10/war-or-no-war-abu-dhabi-wants-to-be-the-capital-of-capital",
+      "excerpt": "Its annual financial shindig was a show of ambition",
+      "publishedAt": "2026-12-10T10:10:45.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "A research-fraud scandal rattles economics",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/10/a-research-fraud-scandal-rattles-economics",
+      "excerpt": "It suggests economists are too often blinded by their love of natural experiments",
+      "publishedAt": "2026-12-10T10:10:30.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Do blacklisted Russian firms still channel a vital alloy to America?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/09/do-blacklisted-russian-firms-still-channel-a-vital-alloy-to-america",
+      "excerpt": "China may not be the only risky source of strategic metals",
+      "publishedAt": "2026-12-09T22:23:54.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Is Bitcoin dead, for real this time?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/08/is-bitcoin-dead-for-real-this-time",
+      "excerpt": "A cryptography breakthrough would be the final nail in the coffin",
+      "publishedAt": "2026-12-08T19:02:14.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Stock markets are tuning out Trump on tariffs",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs",
+      "excerpt": "But oil traders still watch the White House",
+      "publishedAt": "2026-12-07T21:49:59.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "The stock market has become impossible to value",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+      "excerpt": "Soaring earnings are confounding the usual gauges",
+      "publishedAt": "2026-12-06T18:19:02.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Is AI to blame for the graduate recession?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+      "excerpt": "Trouble may have started with Zoom, not ChatGPT",
+      "publishedAt": "2026-12-03T12:15:43.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Is OPEC about to implode?",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/03/is-opec-about-to-implode",
+      "excerpt": "Months after the Emirati exit, Iraq is questioning the value of the cartel",
+      "publishedAt": "2026-12-03T10:23:19.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Diversifying supply chains is hard—just ask Europe",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
+      "excerpt": "The EU is trying to reduce its economic dependencies on China",
+      "publishedAt": "2026-12-03T10:19:15.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Unpacking Warren Buffett’s remarkable record",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+      "excerpt": "He knew what to value. Usually, the market came to agree",
+      "publishedAt": "2026-12-02T22:49:25.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "China’s communists have too much faith in the stock market",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/chinas-communists-have-too-much-faith-in-the-stock-market",
+      "excerpt": "They see share prices as a test of their “performance legitimacy”",
+      "publishedAt": "2026-12-01T20:29:23.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Youngsters are AI-proofing their future careers",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+      "excerpt": "Even before the technology disrupts the jobs market, they are changing what they learn",
+      "publishedAt": "2026-12-01T19:47:54.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Meat is getting more expensive—except pork",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
+      "excerpt": "Pigs no longer bring home the bacon",
+      "publishedAt": "2026-11-30T19:14:44.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "History’s warning lesson for Anthropic",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
+      "excerpt": "As tech stocks plunge, recall the fate of the East India Company",
+      "publishedAt": "2026-11-26T09:49:07.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "The fall of China’s most trusted wealth manager",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/26/the-fall-of-chinas-most-trusted-wealth-manager",
+      "excerpt": "A hard landing for CreditEase",
+      "publishedAt": "2026-11-26T09:47:52.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Mexico’s export boom is real—and disappointing",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/26/mexicos-export-boom-is-real-and-disappointing",
+      "excerpt": "AI servers are no pickup trucks",
+      "publishedAt": "2026-11-26T09:45:41.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Can America’s government afford “affordability”?",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/25/can-americas-government-afford-affordability",
+      "excerpt": "Making things cheap is expensive",
+      "publishedAt": "2026-11-25T22:33:27.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "The Economist Pro newsletter: In praise of spectacular data",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/25/the-economist-pro-newsletter-in-praise-of-spectacular-data",
+      "excerpt": "Kenneth Cukier, our deputy executive editor, argues that the lifeblood of modern economies is not so much energy or AI, but information.",
+      "publishedAt": "2026-11-25T13:33:52.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Are America’s supply chains really more vulnerable than China’s?",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/24/are-americas-supply-chains-really-more-vulnerable-than-chinas",
+      "excerpt": "Mapping the vulnerabilities in global commerce",
+      "publishedAt": "2026-11-24T20:34:14.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Copper shows how AI is messing with markets",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/24/copper-shows-how-ai-is-messing-with-markets",
+      "excerpt": "The pitfalls of being a proxy bet for a technological revolution",
+      "publishedAt": "2026-11-24T18:12:38.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "How much more air can come out of the AI trade?",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/22/how-much-more-air-can-come-out-of-the-ai-trade",
+      "excerpt": "Markets are troubled—for good reason",
+      "publishedAt": "2026-11-22T19:44:21.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Saudi Arabia’s $1trn wealth pot suffers an identity crisis",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/22/saudi-arabias-1trn-wealth-pot-suffers-an-identity-crisis",
+      "excerpt": "The Public Investment Fund is distracted, and not just by war",
+      "publishedAt": "2026-11-22T11:13:42.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "economist-finance",
+      "title": "Bond yields are rising everywhere—except China",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/19/bond-yields-are-rising-everywhere-except-china",
+      "excerpt": "The Chinese central bank has cut interest rates despite itself",
+      "publishedAt": "2026-11-19T10:04:37.000Z",
+      "category": "finance",
+      "source": "The Economist Finance"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "publishedAt": "2026-12-23T18:43:15.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "publishedAt": "2026-12-23T22:16:20.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "圣诞节前夕是美国客运高峰期，但极端天气席卷全国。美国中部大片地区遭遇暴风雪预警，南部地区则面临山洪暴发及龙卷风的严重威胁。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+      "publishedAt": "2026-12-23T16:02:19.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+      "publishedAt": "2026-12-23T16:56:28.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "publishedAt": "2026-12-23T12:36:17.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "publishedAt": "2026-12-23T08:03:46.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+      "publishedAt": "2026-12-23T16:54:36.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "publishedAt": "2026-12-23T15:26:37.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "publishedAt": "2026-12-23T11:09:01.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "publishedAt": "2026-12-23T10:54:54.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Dozens killed in second deadly mudslide in Peru in a week",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "publishedAt": "2026-12-23T10:18:51.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "publishedAt": "2026-12-23T01:18:57.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+      "publishedAt": "2026-12-23T08:04:26.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "publishedAt": "2026-12-22T20:13:34.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
+      "publishedAt": "2026-12-23T00:23:56.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "publishedAt": "2026-12-23T03:03:02.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "publishedAt": "2026-12-22T22:17:03.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "publishedAt": "2026-12-22T16:41:08.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "publishedAt": "2026-12-22T20:04:03.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "publishedAt": "2026-12-22T07:46:08.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
+      "publishedAt": "2026-12-23T14:08:12.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
+      "publishedAt": "2026-12-22T23:17:10.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus.",
+      "publishedAt": "2026-12-22T07:35:32.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "publishedAt": "2026-12-23T23:00:48.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "孟加拉国前总理谢赫·哈西娜誓言重返国内，但此举在该国引发激烈政治争议。哈西娜目前在该国面临死刑指控，其归国计划加剧了社会的分裂。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Japan has its version of Christmas - with lights, cake and, often, a date",
+      "publishedAt": "2026-12-23T23:00:52.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "日本庆祝圣诞节有其独特文化习俗，主要以灯饰、食用草莓奶油蛋糕以及情侣约会为主，形成了与西方迥异的节日庆祝方式。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+      "publishedAt": "2026-12-23T22:54:43.000Z",
+      "category": "politics",
+      "source": "BBC World",
+      "summary": "一名印度儿科医生因公开挑战大型跨国制药公司而成为公众人物，他致力于通过对抗药企巨头的垄断行为，以降低医疗成本来拯救更多患病儿童。"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "publishedAt": "2026-12-23T00:36:26.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "bbc-world",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "publishedAt": "2026-12-23T00:24:28.000Z",
+      "category": "politics",
+      "source": "BBC World"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
+      "excerpt": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+      "publishedAt": "2026-12-23T23:08:24.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "美国艺术家玛吉·艾琳（Maggie Eileen）在伯利恒隔离墙上创作了一幅壁画，描绘了身穿巴勒斯坦传统头巾（keffiyeh）的圣婴耶稣形象，以此表达对当地局势的关注。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+      "excerpt": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
+      "publishedAt": "2026-12-23T22:32:54.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "由于引发严重的生态危机，智利政府关闭了一座大型铜矿。英美资源集团（Anglo American）的高管正就此项被称为智利「最严重环境悲剧」的事件接受法律审查。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
+      "excerpt": "The Trump administration agreed to sell the American Red Cross’s historic headquarters to a private foundation.",
+      "publishedAt": "2026-12-23T21:54:24.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "特朗普政府以 2500 万美元的价格将美国红十字会的一处历史性总部大楼出售给一家私人基金会，引发民主党人的强烈质疑，认为该交易存在利益冲突。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "South Korean students protest ousting of Supreme Court chief justice",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+      "excerpt": "Thousands of South Korean students protest the government's push to oust the Supreme Court chief justice.",
+      "publishedAt": "2026-12-23T21:43:40.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "数千名韩国学生走上街头，抗议政府罢免最高法院首席大法官的行动。示威者认为此举威胁司法独立，表达了对行政权力干预司法过程的严重不满。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "International force to deploy to Gaza by February: Board of Peace official",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+      "excerpt": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
+      "publishedAt": "2026-12-23T21:43:13.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "和平委员会官员表示，一支国际部队将于 2 月部署至加沙地带。官方强调哈马斯必须实现非军事化，并指出外交路径已制定了明确的具体时间表。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Borrowing to eat: How Yemeni families are surviving on credit",
+      "url": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
+      "excerpt": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+      "publishedAt": "2026-12-23T21:34:45.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "受长期危机影响，也门家庭被迫依靠赊账购买食品维持生计。当地杂货店主陷入困境，在帮助社区邻里与维持店铺经营之间面临艰难的生存抉择。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Beirut port blast: Are victims’ families closer to justice?",
+      "url": "https://www.aljazeera.com/news/2026/12/23/beirut-port-blast-are-victims-families-closer-to-justice?traffic_source=rss",
+      "excerpt": "A Lebanese judge has indicted more than 50 people, but the families could still wait years for a verdict.",
+      "publishedAt": "2026-12-23T21:33:30.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "黎巴嫩贝鲁特港口爆炸案调查取得进展，法官已起诉超过 50 名相关人员。尽管如此，受害者家属仍可能需要经历漫长的诉讼过程才能获得最终判决。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Is Trump planning to invade Cuba? What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know?traffic_source=rss",
+      "excerpt": "US military drills near Guantanamo Bay raise tensions as Cuba's top envoy in Washington says Havana is 'not a threat'.",
+      "publishedAt": "2026-12-23T21:33:27.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "近期美国在关塔那摩湾附近的军事演习引发外界对于「美国是否计划入侵古巴」的猜测。古巴驻华盛顿高级特使公开表态，称哈瓦那并非威胁。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+      "excerpt": "Torrential rain inundates the region, leaving 34 Bolivian miners trapped, thousands displaced across Paraguay and Peru.",
+      "publishedAt": "2026-12-23T21:32:01.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "受创纪录的厄尔尼诺现象影响，南美洲多地暴发致命洪水。灾害导致 34 名玻利维亚矿工被困，巴拉圭和秘鲁有数千人流离失所，对节日造成严重干扰。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
+      "excerpt": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
+      "publishedAt": "2026-12-23T20:45:07.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "在预定的 48 小时乌克兰圣诞停火协议生效前，俄罗斯拒绝让步，并向乌克兰境内发射了一系列弹道导弹，加剧了区域紧张局势。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
+      "excerpt": "Canada summons Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
+      "publishedAt": "2026-12-23T20:42:49.000Z",
+      "category": "politics",
+      "source": "Al Jazeera",
+      "summary": "俄罗斯袭击造成乌克兰境内至少 20 人死亡。其中一架俄军无人机击中了基辅的加拿大外交人员住宅楼，引发加拿大政府召见俄罗斯驻加大使表示抗议。"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Is Iran’s influence in the Middle East waning?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+      "excerpt": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+      "publishedAt": "2026-12-23T20:29:35.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "‘Toyflation’ hits Christmas gift prices in US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
+      "excerpt": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
+      "publishedAt": "2026-12-23T20:01:07.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "excerpt": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
+      "publishedAt": "2026-12-23T19:50:40.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Dozens dead in second landslide to hit Peru in a week",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+      "excerpt": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+      "publishedAt": "2026-12-23T19:48:32.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US confirms death of Mahmood Habibi after more than four years missing",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+      "excerpt": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
+      "publishedAt": "2026-12-23T19:40:49.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+      "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+      "excerpt": "Charge d'affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+      "publishedAt": "2026-12-23T19:34:01.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+      "excerpt": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
+      "publishedAt": "2026-12-23T19:33:44.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Six killed in South Africa by lightning strike during football match",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
+      "excerpt": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
+      "publishedAt": "2026-12-23T19:19:48.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
+      "excerpt": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
+      "publishedAt": "2026-12-23T19:10:14.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+      "excerpt": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is 'surreal'.",
+      "publishedAt": "2026-12-23T19:01:05.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+      "excerpt": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
+      "publishedAt": "2026-12-23T18:55:34.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "US new home sales hit four-year low amid mortgage rate spike",
+      "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+      "excerpt": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
+      "publishedAt": "2026-12-23T18:53:07.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
+      "excerpt": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
+      "publishedAt": "2026-12-23T18:39:31.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    },
+    {
+      "sourceId": "aljazeera",
+      "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss",
+      "excerpt": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
+      "publishedAt": "2026-12-23T18:27:32.000Z",
+      "category": "politics",
+      "source": "Al Jazeera"
+    }
+  ]
+}
