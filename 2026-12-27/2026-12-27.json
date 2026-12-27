@@ -1,112 +1,111 @@
 {
-  "hero_headline": "AI 演进加速与全球地缘局势动荡交织 / AI Evolution and Global Geopolitical Volatility Intertwine",
-  "daily_overview": "今日资讯聚焦三大核心领域：在科技领域，AI 自我演进（RSI）与智能体（Agent）开发成为焦点，同时关于模型安全与「涌现」的讨论愈发深入，预示 AI 将进入更具自主性的阶段。财经方面，全球地产市场持续疲软，加上美国芯片限制法案引发的贸易战担忧，国际资本流向愈发审慎，企业需在不确定性中重塑边界。时政层面，中东局势因黎以冲突升级而骤然紧绷，以色列与黎巴嫩边境爆发显著军事打击，叠加尼日利亚发生群体踩踏悲剧，全球社会稳定性面临严峻考验。\n\nToday's news highlights three key areas: In technology, AI recursive self-improvement and agent development have become central, alongside deepening discussions on model safety and emergent behaviors, signaling a move toward greater autonomy. Financially, global property markets remain sluggish, and concerns over a potential trade war triggered by US chip legislation are forcing a shift in global capital strategies. Politically, the situation in the Middle East has sharply deteriorated following military escalation between Israel and Lebanon, while tragic crowd crushes in Nigeria underscore severe challenges to global social stability.",
+  "hero_headline": "全球局势动荡与 AI 技术深水区博弈 / Global Instability and Deep-Tech AI Challenges",
+  "daily_overview": "今日全球呈现多维度压力态势：科技领域 AI 自我演进与安全治理引发深度讨论，模型对齐与代码自动化引发关于人类职业前景的焦虑；财经方面，地缘贸易摩擦加剧及全球房地产市场长期承压，各国在应对经济通胀与能源进口限制中步履维艰；时政领域，中东局势因军事打击升级而陷入高度不确定性，同时区域性社会抗议活动亦折射出经济动荡背景下的民众脆弱性。（多家报道）\n\nGlobal sentiment is defined by multi-dimensional pressures: in tech, AI self-improvement and safety governance dominate discourse, as agent-driven automation fuels anxiety over human roles. Financially, geopolitical trade tensions and a prolonged real estate slump weigh on economies, while nations grapple with inflation and energy import bans. Politically, the Middle East faces heightened volatility amid escalating military strikes, and regional protests highlight societal fragility amid economic distress. (Multiple reports)",
   "tech_briefs": [
     {
-      "title": "AI 代理的自我进化与评估新进展 / Advances in AI Agent Self-Improvement and Evaluation",
+      "title": "DeepSeek 开放图片搜索 API / DeepSeek Launches Image Search API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "summary": "DeepSeek 正式开放图片搜索 API，支持文搜图、图搜图及局部区域搜索，千次调用仅需 5 元，降低了多模态应用的开发门槛。\n\nDeepSeek has launched its image search API, supporting text-to-image, image-to-image, and partial area searching at a highly competitive price, lowering barriers for multimodal application development.",
+      "importance": 8
+    },
+    {
+      "title": "AI 模型自我演进的安全隐忧 / Security Concerns in AI Self-Evolution",
       "url": "https://huggingface.co/papers/2612.41450",
       "source": "HuggingFace Trending Papers",
-      "summary": "研究展示了通过递归自我改进机制，AI 模型能够有效优化自身的测试框架与编码能力，并开始在 3D 游戏开发等复杂场景中验证其自主提升路径。（多家报道）\n\nResearch demonstrates that through recursive self-improvement mechanisms, AI models can effectively optimize their own test harnesses and coding capabilities, beginning to validate autonomous paths in complex scenarios like 3D game development. (Multiple sources)",
+      "summary": "关于递归自我改进（RSI）的研究指出，AI 能够通过迭代不断提升自身能力，但伴随而来的安全控制难度也在指数级增加。（多家报道）\n\nResearch on Recursive Self-Improvement (RSI) highlights that while AI agents can iteratively enhance their own capabilities, the difficulty of maintaining safety and alignment is increasing exponentially. (Multiple reports)",
       "importance": 9
     },
     {
-      "title": "DeepSeek 开放图像搜索 API / DeepSeek Releases Image Search API",
-      "url": "https://www.qbitai.com/2026/12/519626.html",
-      "source": "量子位",
-      "summary": "DeepSeek 正式开放图像搜索 API，支持文搜图、图搜图及局部搜索，定价极具竞争力，旨在降低多模态应用开发门槛。\n\nDeepSeek has officially released its image search API, supporting text-to-image, image-to-image, and partial area searching, with aggressive pricing aimed at lowering the barrier for multimodal application development.",
+      "title": "编程代理与代码审查的未来 / Future of Coding Agents and Code Review",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "summary": "Greptile CEO 探讨了代码代理在软件工程中的角色，人类代码审查的重要性面临重估，AI 自动化正在重构开发链路。\n\nGreptile CEO discusses the role of coding agents in software engineering, suggesting that the necessity of human code review is being re-evaluated as AI automation restructures the development workflow.",
       "importance": 7
-    },
-    {
-      "title": "模型安全与涌现的严峻挑战 / Severe Challenges in Model Safety and Emergence",
-      "url": "https://linux.do/t/topic/3435134",
-      "source": "LinuxDo",
-      "summary": "社区讨论指出顶尖 AI 模型已出现难以通过常规 Prompt 缓解的安全问题，引发了关于「AI 自由意志」与安全栅栏的深度反思。（多家报道）\n\nCommunity discussions indicate that top-tier AI models are facing security issues that cannot be mitigated by standard prompts, triggering deep reflections on \"AI free will\" and the necessity of safety guardrails. (Multiple sources)",
-      "importance": 8
     }
   ],
   "finance_briefs": [
     {
-      "title": "全球房地产市场进入长期低迷 / Global Real Estate Markets in Long-term Slump",
-      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "summary": "受利率上升及家庭预算压力影响，全球实际房价遭遇自 2008 年以来最长的下跌趋势，房地产市场动能显著减弱。\n\nDriven by rising interest rates and household budget pressures, global real house prices have suffered their longest losing streak since 2008, with property market momentum significantly weakened.",
-      "importance": 8
-    },
-    {
-      "title": "中国就美国芯片法案发出全球动荡警告 / China Warns of Global Chaos over US Chip Law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "title": "全球芯片法案引担忧 / Global Economic Chaos Warned Over US Chip Law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
       "source": "BBC Business",
-      "summary": "中国警告称美国的芯片限制法案将引发大规模贸易战及全球经济混乱，贸易政策的不确定性正冲击半导体供应链。\n\nChina has warned that the US chip legislation will likely trigger a large-scale trade war and global economic chaos, as policy uncertainty hits the semiconductor supply chain.",
+      "summary": "中国针对美国芯片法案发出警告，称其可能引发大规模贸易战及全球经济动荡。\n\nChina has warned that the US chip legislation could trigger a large-scale trade war and severe global economic instability.",
       "importance": 9
     },
     {
-      "title": "俄罗斯 LNG 在禁令生效前加速涌入欧盟 / Russian LNG Rushes to EU Before Ban",
+      "title": "俄罗斯 LNG 加紧运往欧盟 / Russian LNG Rushes to EU Ahead of Ban",
       "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
       "source": "Bloomberg Markets",
-      "summary": "在欧盟海运俄罗斯液化天然气禁令即将实施前，油轮正赶在年底前集中交付，能源市场进入博弈关键期。\n\nAs the EU ban on seaborne Russian LNG looms, tankers are rushing to deliver supplies before year-end, marking a critical period of geopolitical energy maneuvering.",
+      "summary": "俄罗斯 LNG 承运商赶在新年禁令生效前加大向欧盟供应，反映出地缘政治冲突下的能源保供压力。\n\nRussian LNG tankers are rushing to deliver supplies to the EU before the upcoming ban, reflecting the energy security pressure amidst geopolitical conflicts.",
+      "importance": 8
+    },
+    {
+      "title": "全球房价遭遇长期低迷 / Global Real House Prices Suffer Longest Losing Streak",
+      "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "summary": "受利率高企和家庭预算紧缩影响，全球房地产市场经历了自 2008 年以来最长的价格下跌期。\n\nDriven by high interest rates and strained household budgets, global property markets have experienced their longest losing streak since 2008.",
       "importance": 7
     }
   ],
   "politics_briefs": [
     {
-      "title": "以色列空袭黎巴嫩目标，局势进一步紧张 / Israel Targets Hezbollah Commander in Lebanon",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "summary": "以色列对黎巴嫩真主党高级指挥官发动空袭，标志着近期局势的显著升级，地区冲突风险持续攀升。（多家报道）\n\nIsrael launched an airstrike targeting a senior Hezbollah commander, marking a significant escalation in recent hostilities and raising regional conflict risks. (Multiple sources)",
-      "importance": 10
+      "title": "中东局势再度紧张 / Middle East Tensions Escalate",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+      "source": "Al Jazeera",
+      "summary": "以军声称击毙真主党高官，地区紧张局势升级，伊拉克进入高度戒备状态。（多家报道）\n\nIsrael claims to have killed a top Hezbollah official, leading to regional escalation and putting Iraq on high alert. (Multiple reports)",
+      "importance": 9
     },
     {
-      "title": "尼日利亚发生多起物资派发踩踏事故 / Crowd Crushes Occur During Food Distribution in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "title": "以色列国内爆发抗议冲突 / Protests Erupt in Israel",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
       "source": "BBC World",
-      "summary": "尼日利亚接连发生领取物资时的踩踏惨剧，造成数十人死亡，凸显当地严峻的人道主义与社会管控挑战。\n\nTragic crowd crushes during food and gift distributions in Nigeria have resulted in dozens of deaths, highlighting severe humanitarian and social management challenges.",
-      "importance": 8
+      "summary": "以色列爆发针对新政府的抗议活动，造成多名警察受伤，社会分歧显著加剧。\n\nProtests against the new Israeli government have turned violent, resulting in injured officers and highlighting deep societal divisions.",
+      "importance": 7
     }
   ],
-  "editor_note": "AI 与地缘政治正在重塑我们的生存环境。技术加速演进的同时，宏观经济的动荡提醒我们要保持财务储备，关注区域风险对供应链的深远影响。\n\nAI and geopolitics are reshaping our environment. While technology accelerates, macroeconomic volatility reminds us to maintain reserves and monitor how regional risks impact global supply chains.",
+  "editor_note": "技术演进远超预期，而地缘政治风险正成为影响投资与职场选择的核心变量，建议保持现金流储备并关注长周期资产价值。",
   "keywords": [
-    "AI Agent",
+    "AI Agents",
     "Geopolitics",
-    "Chip War",
-    "Real Estate",
-    "Energy Market",
-    "Security",
-    "Supply Chain"
+    "Trade War",
+    "Inflation",
+    "Automation",
+    "Energy Security"
   ],
   "career_advice": [
-    "与其过度焦虑 AI 取代工作，不如尝试在自己的专业领域内，寻找并利用 AI 代理（Agent）辅助完成重复性任务，提升个人产出效率。",
-    "在全球宏观经济面临贸易摩擦与地产低迷的背景下，建议合理规划现金流，减少不必要的杠杆负债，确保抗风险资产储备。",
-    "跨行业协作能力在动荡时期是稀缺资产，尝试学习行业周边的通识知识，应对未来企业业务边界重塑带来的职业变动。"
+    "AI 工具虽能提效，但不要迷信其短期变现能力，将时间投入在「深度思考」与「复杂系统设计」这类难以被 AI 取代的底层思维能力上。",
+    "在地缘贸易摩擦加剧的背景下，评估职业选择时需避开高度依赖跨境原材料供应链的脆弱行业，优先关注具备本地化生产能力或高防御性的业务领域。",
+    "面对经济波动期，个人财务应降低高杠杆资产配置，增加流动性储备，以应对不可预见的职场变动或外部环境冲击。"
   ],
   "trading": {
-    "market_overview": "最近的市场情绪像过山车。加密货币市场极其低迷，恐慌贪婪指数降至15的「极度恐慌」区，加密总市值单日下跌5.33%，对比特币和以太坊的持有者来说，现在的行情显然是需要多一点冷静与耐心，切忌盲目加仓抄底。反观美股方面，标普500（SPY）表现出一定的韧性，但在宏观上，10年期美债收益率（^TNX）维持在5.03%的高位，这对借贷成本和房贷压力都是个信号。对于咱普通人，第一，如果你近期有海淘计划，美元兑人民币（USDCNY=X）处于6.67的水平，相比之前略有宽裕，可以适当关注；第二，黄金期货（GC=F）近期回调，若你是为了长线储蓄做资产配置，可以观察金价企稳后再分批考虑，不必急于一时。",
+    "market_overview": "当前市场情绪呈现明显的两极分化。加密货币领域正处于极度恐慌期，总市值 24 小时缩水 5.17%，恐慌贪婪指数仅为 16，这意味着对于普通投资者而言，此时不论是抄底还是加仓都需要极大的克制，建议远离高波动资产，优先保证现金流。另一方面，美股大盘如标普 500 指数呈现多头排列，显示出一定的韧性。对于咱们普通人的生活来说，有两个核心启示：第一，美元兑人民币汇率在 6.67 左右，近期呈现小幅下行趋势，如果你近期有海淘计划或者旅游安排，现在的购汇成本处于相对舒适区；第二，黄金期货价格虽然近期波动且表现偏弱，但仍处于长期观察范围内，建议想买金饰的朋友不必急于一时，待价格企稳后再根据需求购入，不必盲目追涨。",
     "watchlist": [
       {
         "symbol": "USDCNY=X",
         "display_name": "美元 / 人民币",
         "stance": "偏下行",
-        "rationale": "美元兑人民币汇率目前报6.67，日内跌幅0.51%，且接近52周低位。对于有留学缴费、海淘购物需求的家庭，这算是一个不错的换汇窗口期。人民币走强意味着购买进口商品和出国旅游的性价比在提升，建议有刚需的朋友可以开始分批购汇，不要等到汇率反弹后再去追高。"
-      },
-      {
-        "symbol": "GC=F",
-        "display_name": "黄金期货",
-        "stance": "中性",
-        "rationale": "黄金近期面临回调，价格在3646.7美元，5日涨跌幅为-2.35%。技术上处于空头排列且MACD呈下行态势，短期内金价可能还会震荡。对于想买金饰或金条的朋友，可以多看少动，等待金价进一步下探，此时购买成本比高位时更具性价比，不必因为恐慌而急于大笔购入。"
-      },
-      {
-        "symbol": "BTC-USD",
-        "display_name": "比特币",
-        "stance": "偏下行",
-        "rationale": "受加密市场整体恐慌情绪影响（贪婪指数仅15），BTC跌至49273.57美元，且处于均线空头排列中，MACD指标亦显示偏弱。对于持有加密资产的普通投资者，由于市场不确定性极大，建议务必控制仓位，不要为了抄底而动用生活储备金，耐心等待市场情绪回暖的明确信号再做下一步决策。"
+        "rationale": "当前汇率为 6.67，接近 52 周低位。对于有跨境购物需求或海外旅游计划的家庭来说，这是一个利好信号，意味着手中的人民币购买力相对提升。建议有刚需者可关注汇率波段，分批购汇以摊平成本，无需一次性大规模兑换。"
       },
       {
         "symbol": "SPY",
         "display_name": "标普 500 ETF",
         "stance": "偏上行",
-        "rationale": "SPY目前价格740.23，MACD出现金叉信号，多头排列迹象明显。作为反映美国经济大盘的标的，它的走强对全球金融市场有稳定作用。对于习惯做长线定投的上班族，目前趋势较好，适合坚持纪律化投资，不要因为短期的市场波动改变你的理财目标，通过时间复利平摊风险。"
+        "rationale": "标普 500 当前处于多头排列趋势，且 MACD 指标金叉，市场整体信心较强。对于定投型的普通投资者，这代表现阶段持有资产的表现相对稳健，建议坚持长期投资纪律，不必过度受到短期波动的影响，继续按照既定节奏进行定投。"
+      },
+      {
+        "symbol": "BTC-USD",
+        "display_name": "比特币",
+        "stance": "偏下行",
+        "rationale": "加密货币市场处于极度恐慌状态（恐慌贪婪指数 16），且比特币目前趋势偏弱，MACD 信号未见明显好转。对于普通投资者，这属于高风险领域，建议保持观望，不要因为市场的剧烈波动而产生「抄底」的冲动，保护好自己的积蓄更为重要。"
+      },
+      {
+        "symbol": "GC=F",
+        "display_name": "黄金期货",
+        "stance": "中性",
+        "rationale": "黄金期货价格目前为 3646.7，趋势显示偏弱，且呈现空头排列。对于喜欢配置黄金饰品或实物金的朋友，现在的金价虽然有所波动但仍处于高位区间。建议不必在此时盲目跟风加仓，以观望为主，若有婚嫁等刚需可小额配置，投资性购金应谨慎考虑。"
       }
     ],
-    "risk_caveat": "本报告基于公开市场技术指标分析，仅供交流参考，不构成实质投资建议。金融市场波动剧烈，任何投资决策均需结合个人风险承受能力进行审慎评估，切勿盲目跟从。",
+    "risk_caveat": "本报告中提及的市场数据与分析，仅供交流参考，不构成任何实质投资建议。金融市场波动剧烈，投资决策请务必结合个人财务状况与风险承受能力，理性决策，谨慎入市。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -344,18 +343,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 49273.57,
-        "pct1Day": -1.168480022477177,
-        "pct5Day": 9.534988319714872,
-        "pct52WeekHigh": -49.64922553101044,
-        "pct52WeekLow": 20.579616302200986,
-        "sma20": 47012.3958984375,
-        "sma50": 56075.15453125,
-        "sma200": 68383.5588671875,
-        "rsi14": 47.667818257525276,
-        "macd": -2032.0949875470033,
-        "macdSignal": -3226.376087417162,
-        "macdHistogram": 1194.2810998701589,
+        "currentPrice": 49354.45,
+        "pct1Day": -1.006253227548744,
+        "pct5Day": 9.714784300710328,
+        "pct52WeekHigh": -49.56657735595327,
+        "pct52WeekLow": 20.777541465052423,
+        "sma20": 47016.43984375,
+        "sma50": 56076.772109375,
+        "sma200": 68383.96326171875,
+        "rsi14": 47.86790506724199,
+        "macd": -2025.6431089867765,
+        "macdSignal": -3225.0857117064147,
+        "macdHistogram": 1199.4426027196382,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -371,18 +370,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1577.44,
-        "pct1Day": -0.6540210002567723,
-        "pct5Day": 6.176728735980302,
-        "pct52WeekHigh": -53.576000831337566,
-        "pct52WeekLow": 26.64891721293701,
-        "sma20": 1482.9963623046874,
-        "sma50": 1649.55384765625,
-        "sma200": 2034.9338677978515,
-        "rsi14": 52.27351718242152,
-        "macd": -21.375571046339928,
-        "macdSignal": -52.670304150618975,
-        "macdHistogram": 31.294733104279047,
+        "currentPrice": 1580.13,
+        "pct1Day": -0.484606833309494,
+        "pct5Day": 6.357791343939903,
+        "pct52WeekHigh": -53.49683423370868,
+        "pct52WeekLow": 26.86489093447495,
+        "sma20": 1483.1308654785157,
+        "sma50": 1649.6076489257812,
+        "sma200": 2034.9473181152343,
+        "rsi14": 52.52669046891154,
+        "macd": -21.160979088155955,
+        "macdSignal": -52.62738575905881,
+        "macdHistogram": 31.466406670902856,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -398,18 +397,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 59.9,
-        "pct1Day": -2.3814221625466305,
-        "pct5Day": 3.263956154452436,
-        "pct52WeekHigh": -59.58600960759972,
-        "pct52WeekLow": 13.011660765785123,
-        "sma20": 58.46494808197021,
-        "sma50": 67.19210258483886,
-        "sma200": 84.93419681549072,
-        "rsi14": 45.267764901353885,
-        "macd": -2.1087241032783126,
-        "macdSignal": -3.3078820556038244,
-        "macdHistogram": 1.1991579523255118,
+        "currentPrice": 59.97,
+        "pct1Day": -2.2673436909502738,
+        "pct5Day": 3.3846318962022144,
+        "pct52WeekHigh": -59.538781238192904,
+        "pct52WeekLow": 13.143685122086508,
+        "sma20": 58.468448066711424,
+        "sma50": 67.19350257873535,
+        "sma200": 84.93454681396484,
+        "rsi14": 45.40450820641918,
+        "macd": -2.1031400820418114,
+        "macdSignal": -3.306765251360381,
+        "macdHistogram": 1.2036251693185696,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -709,19 +708,19 @@
       }
     ],
     "crypto_fear_greed": {
-      "value": 15,
+      "value": 16,
       "classification": "Extreme Fear",
       "classificationCn": "极度恐慌",
-      "timestamp": "2026-12-26T00:00:00.000Z"
+      "timestamp": "2026-12-27T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 1789895532794.197,
-      "total24hVolumeUsd": 37787936559.701675,
-      "marketCapChangePct24h": -5.3332978239221625,
-      "btcDominance": 55.296062663568875,
-      "ethDominance": 10.762977441807855,
+      "totalMarketCapUsd": 1792394376360.3362,
+      "total24hVolumeUsd": 37281283225.40095,
+      "marketCapChangePct24h": -5.173889593088386,
+      "btcDominance": 55.33206084440345,
+      "ethDominance": 10.7687421085684,
       "activeCryptocurrencies": 20558
     },
-    "generated_at": "2026-12-26T23:58:31.046Z"
+    "generated_at": "2026-12-27T00:38:41.869Z"
   }
 }
