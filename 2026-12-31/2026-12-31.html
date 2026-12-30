@@ -1,0 +1,1991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日简报 · 2026-12-31</title>
+<style>
+  :root {
+    --bg: #fafaf9;
+    --bg-elevated: #ffffff;
+    --fg: #18181b;
+    --fg-soft: #3f3f46;
+    --muted: #71717a;
+    --rule: #e4e4e7;
+    --card: #f4f4f5;
+    --link: #1d4ed8;
+    --accent: #18181b;
+    --accent-fg: #fafaf9;
+    --rank-high-bg: #fee2e2;
+    --rank-high-fg: #991b1b;
+    --rank-mid-bg: #fef3c7;
+    --rank-mid-fg: #92400e;
+    --rank-low-bg: #e0e7ff;
+    --rank-low-fg: #3730a3;
+    --hero-grad-from: #fafaf9;
+    --hero-grad-to: #f4f4f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0a0a0a;
+      --bg-elevated: #18181b;
+      --fg: #fafafa;
+      --fg-soft: #d4d4d8;
+      --muted: #a1a1aa;
+      --rule: #27272a;
+      --card: #18181b;
+      --link: #93c5fd;
+      --accent: #fafafa;
+      --accent-fg: #0a0a0a;
+      --rank-high-bg: rgba(239,68,68,0.18);
+      --rank-high-fg: #fca5a5;
+      --rank-mid-bg: rgba(245,158,11,0.18);
+      --rank-mid-fg: #fcd34d;
+      --rank-low-bg: rgba(99,102,241,0.18);
+      --rank-low-fg: #a5b4fc;
+      --hero-grad-from: #18181b;
+      --hero-grad-to: #0a0a0a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+      "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+
+  /* ===== header ===== */
+  header.report-header { margin-bottom: 1.25rem; }
+  .eyebrow {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  h1.report-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0.4rem 0 1.2rem;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .archive-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px dashed var(--rule);
+    padding-bottom: 1px;
+  }
+  .archive-link:hover { color: var(--accent); border-bottom-style: solid; }
+  .hero-card {
+    background: linear-gradient(135deg, var(--hero-grad-from) 0%, var(--hero-grad-to) 100%);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent);
+    padding: 1rem 1.4rem;
+    border-radius: 0.6rem;
+  }
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .hero-headline {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0.35rem 0 0;
+    line-height: 1.45;
+    color: var(--fg);
+  }
+  .overview-card {
+    margin: 0.7rem 0 0;
+    padding: 0.7rem 1.1rem;
+    background: var(--card);
+    border-radius: 0.5rem;
+    border-left: 3px solid var(--muted);
+  }
+  .overview-card .eyebrow { display: block; margin-bottom: 0.3rem; }
+  .overview-text {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: var(--fg-soft);
+  }
+
+  /* ===== primary tabs ===== */
+  .tabs {
+    display: flex;
+    gap: 0.25rem;
+    margin: 1.25rem 0 0.75rem;
+    border-bottom: 1px solid var(--rule);
+    flex-wrap: wrap;
+  }
+  .tab {
+    background: none;
+    border: none;
+    padding: 0.7rem 1.1rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--muted);
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    font-family: inherit;
+    transition: color 0.15s;
+  }
+  .tab:hover { color: var(--fg); }
+  .tab.active {
+    color: var(--fg);
+    border-bottom-color: var(--accent);
+  }
+  .tab .count {
+    font-size: 0.72rem;
+    color: var(--muted);
+    margin-left: 0.4rem;
+    font-weight: 400;
+  }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* ===== digest (AI 简报) — compact ===== */
+  .digest-category { margin-bottom: 1.1rem; }
+  .category-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    margin: 0 0 0.55rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .category-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--fg);
+    margin: 0;
+    letter-spacing: 0.05em;
+  }
+  .category-count {
+    font-size: 0.7rem;
+    color: var(--muted);
+    background: var(--card);
+    padding: 0.12rem 0.45rem;
+    border-radius: 999px;
+  }
+  .brief-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+  @media (min-width: 720px) {
+    .brief-list { grid-template-columns: 1fr 1fr; }
+  }
+  .brief {
+    background: var(--bg-elevated);
+    border: 1px solid var(--rule);
+    border-radius: 0.5rem;
+    padding: 0.7rem 0.95rem;
+    transition: border-color 0.15s, transform 0.15s;
+  }
+  .brief:hover {
+    border-color: var(--muted);
+    transform: translateY(-1px);
+  }
+  .brief-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-bottom: 0.3rem;
+  }
+  .brief-source {
+    font-size: 0.72rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-weight: 500;
+  }
+  .brief-rank {
+    font-size: 0.7rem;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .brief-rank.high { background: var(--rank-high-bg); color: var(--rank-high-fg); }
+  .brief-rank.mid  { background: var(--rank-mid-bg);  color: var(--rank-mid-fg); }
+  .brief-rank.low  { background: var(--rank-low-bg);  color: var(--rank-low-fg); }
+  .brief-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    margin: 0 0 0.3rem;
+    line-height: 1.35;
+  }
+  .brief-title a { color: var(--fg); text-decoration: none; }
+  .brief-title a:hover { color: var(--link); text-decoration: underline; }
+  .brief-summary {
+    margin: 0;
+    color: var(--fg-soft);
+    font-size: 0.86rem;
+    line-height: 1.55;
+  }
+
+  .editor-card {
+    background: var(--card);
+    border-left: 3px solid var(--muted);
+    border-radius: 0.5rem;
+    padding: 1rem 1.3rem;
+    margin: 1.5rem 0 1.2rem;
+  }
+  .editor-card .eyebrow { display: block; margin-bottom: 0.4rem; }
+  .editor-text {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--fg);
+  }
+  .keywords { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1.5rem; }
+  .keyword {
+    background: var(--card);
+    color: var(--fg-soft);
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+  }
+
+  /* ===== L2 sub-tabs ===== */
+  .sub-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 1rem 0;
+  }
+  .sub-tab {
+    background: var(--card);
+    border: 1px solid transparent;
+    padding: 0.5rem 1.05rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--fg-soft);
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+  }
+  .sub-tab:hover { border-color: var(--muted); color: var(--fg); }
+  .sub-tab.active {
+    background: var(--accent);
+    color: var(--accent-fg);
+  }
+  .sub-tab .count {
+    font-size: 0.7rem;
+    opacity: 0.75;
+    margin-left: 0.4rem;
+    font-weight: 400;
+  }
+  .sub-content { display: none; }
+  .sub-content.active { display: block; }
+
+  /* ===== L3 source-tabs ===== */
+  .source-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin: 0.9rem 0 1.3rem;
+    padding-bottom: 0.7rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .source-tab {
+    background: none;
+    border: 1px solid var(--rule);
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    font-size: 0.83rem;
+    color: var(--fg-soft);
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+  }
+  .source-tab:hover { border-color: var(--muted); color: var(--fg); }
+  .source-tab.active {
+    background: var(--fg);
+    color: var(--bg);
+    border-color: var(--fg);
+  }
+  .source-tab .count {
+    font-size: 0.7rem;
+    opacity: 0.75;
+    margin-left: 0.3rem;
+  }
+  .source-content { display: none; }
+  .source-content.active { display: block; }
+
+  /* ===== article cards in raw panels ===== */
+  .article {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .article:first-child { padding-top: 0; }
+  .article:last-child { border-bottom: none; }
+  .article-title {
+    font-size: 1rem;
+    margin: 0 0 0.3rem;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+  .article-title a { color: var(--fg); text-decoration: none; }
+  .article-title a:hover { color: var(--link); text-decoration: underline; }
+  .article-meta { color: var(--muted); font-size: 0.76rem; margin: 0 0 0.35rem; }
+  .article-stats {
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin: 0 0 0.4rem;
+    font-feature-settings: "tnum";
+  }
+  .article-excerpt {
+    margin: 0;
+    color: var(--fg-soft);
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  .article-summary {
+    margin: 0.55rem 0 0;
+    padding: 0.6rem 0.85rem;
+    background: var(--card);
+    border-left: 2px solid var(--link);
+    border-radius: 0.3rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--fg);
+  }
+  .summary-label {
+    display: inline-block;
+    font-size: 0.68rem;
+    color: var(--link);
+    margin-right: 0.4rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .empty {
+    color: var(--muted);
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+  }
+
+  /* ===== trading panel ===== */
+  .crypto-widgets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.55rem;
+    margin: 0.4rem 0 1.2rem;
+  }
+  @media (min-width: 720px) {
+    .crypto-widgets { grid-template-columns: repeat(4, 1fr); }
+  }
+  .crypto-widget {
+    background: var(--bg-elevated);
+    border: 1px solid var(--rule);
+    border-radius: 0.5rem;
+    padding: 0.7rem 0.85rem;
+    text-align: center;
+  }
+  .widget-label {
+    font-size: 0.7rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.3rem;
+  }
+  .widget-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    color: var(--fg);
+    line-height: 1.1;
+  }
+  .widget-sub {
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-top: 0.25rem;
+  }
+  .widget-sub.positive { color: #16a34a; }
+  .widget-sub.negative { color: #dc2626; }
+  @media (prefers-color-scheme: dark) {
+    .widget-sub.positive { color: #4ade80; }
+    .widget-sub.negative { color: #fca5a5; }
+  }
+  .crypto-widget.fg-fear-extreme { border-left: 4px solid #b91c1c; }
+  .crypto-widget.fg-fear-extreme .widget-value { color: #b91c1c; }
+  .crypto-widget.fg-fear { border-left: 4px solid #d97706; }
+  .crypto-widget.fg-fear .widget-value { color: #d97706; }
+  .crypto-widget.fg-neutral { border-left: 4px solid var(--muted); }
+  .crypto-widget.fg-greed { border-left: 4px solid #65a30d; }
+  .crypto-widget.fg-greed .widget-value { color: #65a30d; }
+  .crypto-widget.fg-greed-extreme { border-left: 4px solid #16a34a; }
+  .crypto-widget.fg-greed-extreme .widget-value { color: #16a34a; }
+  @media (prefers-color-scheme: dark) {
+    .crypto-widget.fg-fear-extreme .widget-value,
+    .crypto-widget.fg-fear .widget-value { color: #fca5a5; }
+    .crypto-widget.fg-greed .widget-value,
+    .crypto-widget.fg-greed-extreme .widget-value { color: #4ade80; }
+  }
+
+  .trading-overview-card {
+    margin: 0 0 1.5rem;
+    padding: 1rem 1.3rem;
+    background: var(--card);
+    border-radius: 0.5rem;
+    border-left: 3px solid var(--accent);
+  }
+  .trading-overview-card .eyebrow { display: block; margin-bottom: 0.4rem; }
+  .trading-overview-text { font-size: 0.92rem; line-height: 1.75; color: var(--fg-soft); margin: 0; }
+
+  .trading-section-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin: 1.5rem 0 0.8rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+    color: var(--fg);
+    letter-spacing: 0.05em;
+  }
+
+  /* picks (Sonnet's watchlist) */
+  .trading-picks {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+  @media (min-width: 720px) {
+    .trading-picks { grid-template-columns: 1fr 1fr; }
+  }
+  .trading-pick {
+    background: var(--bg-elevated);
+    border: 1px solid var(--rule);
+    border-left: 4px solid var(--muted);
+    border-radius: 0.5rem;
+    padding: 0.8rem 1rem;
+  }
+  .trading-pick.stance-bull { border-left-color: #16a34a; }
+  .trading-pick.stance-bear { border-left-color: #dc2626; }
+  .trading-pick.stance-neutral { border-left-color: var(--muted); }
+  .pick-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    margin-bottom: 0.45rem;
+  }
+  .pick-symbol-block {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+  .pick-symbol { font-weight: 700; font-size: 1rem; color: var(--fg); }
+  .pick-name { color: var(--muted); font-size: 0.82rem; }
+  .pick-stance {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .pick-stance-bull { background: rgba(22,163,74,0.12); color: #16a34a; }
+  .pick-stance-bear { background: rgba(220,38,38,0.12); color: #dc2626; }
+  .pick-stance-neutral { background: var(--card); color: var(--muted); }
+  .pick-rationale { margin: 0; font-size: 0.88rem; line-height: 1.65; color: var(--fg-soft); }
+
+  /* asset-group tabs */
+  .trading-group-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.6rem 0 1.2rem;
+  }
+  .trading-group-tab {
+    background: var(--card);
+    border: 1px solid transparent;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--fg-soft);
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.15s;
+  }
+  .trading-group-tab:hover { border-color: var(--muted); color: var(--fg); }
+  .trading-group-tab.active {
+    background: var(--accent);
+    color: var(--accent-fg);
+  }
+  .trading-group-tab .count {
+    font-size: 0.7rem;
+    opacity: 0.75;
+    margin-left: 0.4rem;
+    font-weight: 400;
+  }
+  .trading-group-content { display: none; }
+  .trading-group-content.active { display: block; }
+
+  /* ticker cards */
+  .ticker-card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--rule);
+    border-radius: 0.55rem;
+    padding: 0.85rem 1.1rem;
+    margin-bottom: 0.7rem;
+  }
+  .ticker-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.65rem;
+  }
+  .ticker-id { min-width: 0; }
+  .ticker-symbol { margin: 0; font-size: 1rem; font-weight: 700; font-family: ui-monospace, "SFMono-Regular", Menlo, monospace; }
+  .ticker-name { margin: 0.15rem 0 0; font-size: 0.82rem; color: var(--muted); }
+  .ticker-price-block { text-align: right; flex-shrink: 0; }
+  .ticker-price { display: block; font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ticker-pct { display: inline-block; font-size: 0.82rem; font-weight: 500; margin-top: 0.15rem; font-variant-numeric: tabular-nums; }
+  .ticker-pct.positive, .positive { color: #16a34a; }
+  .ticker-pct.negative, .negative { color: #dc2626; }
+
+  .ticker-indicators {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.35rem 0.9rem;
+    margin: 0;
+    font-size: 0.82rem;
+    color: var(--fg-soft);
+  }
+  @media (min-width: 720px) {
+    .ticker-indicators { grid-template-columns: repeat(3, 1fr); }
+  }
+  .ticker-indicators > div { display: flex; gap: 0.4rem; align-items: baseline; min-width: 0; }
+  .ticker-indicators dt { color: var(--muted); font-size: 0.74rem; margin: 0; white-space: nowrap; }
+  .ticker-indicators dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 500; color: var(--fg); }
+  .trend-bullish { color: #16a34a; }
+  .trend-bearish { color: #dc2626; }
+  .trend-neutral { color: var(--muted); }
+  .rsi-overbought { color: #d97706; }
+  .rsi-oversold { color: #2563eb; }
+
+  .ticker-signals {
+    margin-top: 0.65rem;
+    padding-top: 0.55rem;
+    border-top: 1px dashed var(--rule);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .signal-pill {
+    font-size: 0.72rem;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+  .signal-pill.tone-bull { background: rgba(22,163,74,0.13); color: #166534; }
+  .signal-pill.tone-bear { background: rgba(220,38,38,0.13); color: #991b1b; }
+  .signal-pill.tone-caution { background: rgba(217,119,6,0.15); color: #92400e; }
+  @media (prefers-color-scheme: dark) {
+    .signal-pill.tone-bull { color: #4ade80; }
+    .signal-pill.tone-bear { color: #fca5a5; }
+    .signal-pill.tone-caution { color: #fcd34d; }
+    .trend-bullish, .positive, .ticker-pct.positive { color: #4ade80; }
+    .trend-bearish, .negative, .ticker-pct.negative { color: #fca5a5; }
+    .rsi-overbought { color: #fcd34d; }
+    .rsi-oversold { color: #93c5fd; }
+    .trading-pick.stance-bull { border-left-color: #4ade80; }
+    .trading-pick.stance-bear { border-left-color: #fca5a5; }
+    .pick-stance-bull { background: rgba(74,222,128,0.15); color: #4ade80; }
+    .pick-stance-bear { background: rgba(252,165,165,0.15); color: #fca5a5; }
+  }
+  .signal-age { opacity: 0.7; font-weight: 400; }
+
+  .trading-risk {
+    margin: 1.5rem 0 0;
+    padding: 0.9rem 1.2rem;
+    background: var(--card);
+    border-radius: 0.45rem;
+    border-left: 3px solid #d97706;
+  }
+  .trading-risk .eyebrow { display: block; margin-bottom: 0.35rem; }
+  .trading-risk p { margin: 0; font-size: 0.82rem; line-height: 1.65; color: var(--fg-soft); }
+
+  footer {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 1.1rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="report-header">
+    <span class="eyebrow">每日简报</span>
+    <h1 class="report-title">2026-12-31</h1>
+    <a class="archive-link" href="../archive.html">← 历史归档</a>
+  </header>
+
+  
+  <section class="hero-card" style="margin-bottom: 1.5rem;">
+    <span class="hero-eyebrow">今日概览 · AI Digest</span>
+    <h2 class="hero-headline">全球局势动荡与 AI 行业深层挑战并存 / Global Instability and Deep AI Industry Challenges</h2>
+    <div class="overview-card" style="margin-top: 1rem;"><p class="overview-text">在即将迈入 2027 年之际，科技领域正面临信任危机与安全挑战，Google 核心代码被盗及 AI 代理商在医疗、金融领域的渗透引发广泛讨论；财经市场因美联储加息预期导致避险情绪升温，油市震荡与加密安全升级成为关注焦点；时政方面，美国对古巴的空袭及俄乌休战引发地缘政治不确定性。全球经济增长动能放缓，技术进步尚未完全转化为生产力，多重风险交织塑造了当前的复杂局面。<br><br>As 2027 approaches, the tech sector faces a trust crisis alongside security threats, highlighted by the theft of Google’s AI code and growing debates over AI agent infiltration in healthcare and finance. Financial markets are experiencing heightened risk aversion due to the Federal Reserve’s hawkish stance, while oil market volatility and encryption upgrades remain critical. Geopolitically, US strikes on Cuba and the Russia-Ukraine ceasefire have fueled uncertainty. Global growth is slowing as technological gains struggle to translate into productivity, defining a complex landscape.</p></div>
+    
+    <div class="editor-card" style="margin-top: 1rem;">
+      <span class="eyebrow">💡 行业趋势与人生建议</span>
+      <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.95rem; color: var(--fg); line-height: 1.6;">
+        <li style="margin-bottom: 0.5rem;">不要过分依赖 AI 工具的自动化能力，专注于培养其难以替代的「跨领域整合」与「复杂决策」能力。</li><li style="margin-bottom: 0.5rem;">在全球宏观风险增加的背景下，职业规划应优先考虑稳定性，同时储备至少两项跨行业通用技能。</li><li style="margin-bottom: 0.5rem;">警惕行业泡沫，在 AI 浪潮中寻找落地性强、能实实在在解决企业经营痛点的岗位，而非仅做算法堆砌。</li>
+      </ul>
+    </div>
+    
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="tech">技术动态<span class="count">51</span></button>
+    <button class="tab" data-tab="trading">市场行情<span class="count">21</span></button>
+    <button class="tab" data-tab="politics">时政观察<span class="count">15</span></button>
+    <button class="tab" data-tab="finance">财经要点<span class="count">12</span></button>
+    <button class="tab" data-tab="community">社区讨论<span class="count">20</span></button>
+  </nav>
+
+  <section class="panel active" data-panel="tech">
+    <nav class="sub-tabs"><button class="sub-tab active" data-sub="github-trending" data-cat="tech">GitHub Trending<span class="count">16</span></button><button class="sub-tab" data-sub="trending-papers" data-cat="tech">热门论文<span class="count">20</span></button><button class="sub-tab" data-sub="x-viral" data-cat="tech">X 推文<span class="count">0</span></button><button class="sub-tab" data-sub="ai-news" data-cat="tech">AI 媒体<span class="count">15</span></button></nav>
+<div class="sub-contents"><div class="sub-content active" data-sub-content="github-trending" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="github-trending" data-sub="github-trending" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://github.com/cursor/plugins" target="_blank" rel="noopener noreferrer">cursor/plugins</a></h3>
+  <p class="article-stats">TypeScript · ★ 32,608 · 🍴 3,445 · 📈 2,631 stars today</p>
+  
+  <p class="article-excerpt">Cursor plugin specification and official plugins</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Cursor 编辑器的官方插件规范及仓库，定义了如何为 Cursor 开发扩展功能。该项目为开发者提供了一套标准化的插件接口，旨在丰富 Cursor 的 AI 辅助编程生态，适合希望为该编辑器添加自定义功能或提升开发效率的开发者参考使用。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/0x0funky/agent-sprite-forge" target="_blank" rel="noopener noreferrer">0x0funky/agent-sprite-forge</a></h3>
+  <p class="article-stats">Python · ★ 14,734 · 🍴 1,188 · 📈 2,252 stars today</p>
+  
+  <p class="article-excerpt">Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Agent Sprite Forge 是一套 AI 智能体技能库，能将自然语言请求自动转化为 2D 游戏素材，包括角色、动作序列、地图及完整的网页端可玩游戏。它简化了游戏资产的生产流程，适合游戏开发者或原型创作者快速生成轻量级游戏内容。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">mattpocock/skills</a></h3>
+  <p class="article-stats">Shell · ★ 362,351 · 🍴 30,640 · 📈 1,703 stars today</p>
+  
+  <p class="article-excerpt">Skills for Real Engineers. Straight from my .agents directory.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 该项目由知名开发者 Matt Pocock 提供，汇集了专为 AI 智能体（.agents）设计的工程化技能集。这些工具旨在提升智能体在复杂编程场景下的解决问题能力，适用于希望优化 AI 编程助手逻辑及提升工程化交付质量的资深开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/OpenBMB/VoxCPM" target="_blank" rel="noopener noreferrer">OpenBMB/VoxCPM</a></h3>
+  <p class="article-stats">Python · ★ 46,671 · 🍴 5,283 · 📈 487 stars today</p>
+  
+  <p class="article-excerpt">VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> VoxCPM2 是一款无需 Tokenizer 的多语言语音生成模型。它支持创意语音设计与高保真的语音克隆，通过底层模型优化实现了更自然、高效的语音合成。适用于需要构建实时对话系统、数字人或个性化音频内容的开发者及研究人员。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener noreferrer">pbakaus/impeccable</a></h3>
+  <p class="article-stats">Rust · ★ 133,976 · 🍴 8,202 · 📈 1,077 stars today</p>
+  
+  <p class="article-excerpt">The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Impeccable 为 AI 编程智能体提供了一套设计词汇与审计标准，帮助开发者在 AI 辅助编程中注入更明确的风格导向与质量审查机制。通过该工具，用户能更精准地“指引”AI 生成高质量代码，有效防范并纠正 AI 生成的低质量代码片段。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener noreferrer">BitterSecurity/Decepticon</a></h3>
+  <p class="article-stats">Python · ★ 32,047 · 🍴 5,638 · 📈 2,028 stars today</p>
+  
+  <p class="article-excerpt">Autonomous Hacking Agent for Red Team</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Decepticon 是一款专为红队测试设计的自主攻击智能体。该工具通过自动化执行攻击链路，帮助安全研究人员在模拟环境中发现潜在漏洞。它利用智能体技术自动识别风险点，适用于安全审计、渗透测试及防御体系的预演评估。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener noreferrer">infiniflow/ragflow</a></h3>
+  <p class="article-stats">Go · ★ 97,194 · 🍴 11,915 · 📈 626 stars today</p>
+  
+  <p class="article-excerpt">RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> RAGFlow 是一款基于智能体原生的 RAG（检索增强生成）引擎，通过深度文档理解将非结构化数据转化为结构化上下文基础架构。它解决了传统 RAG 在复杂文档处理上的局限性，适用于企业构建高性能、高准确度的知识库问答及自动化业务系统。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/thisnick/agent-wechat" target="_blank" rel="noopener noreferrer">thisnick/agent-wechat</a></h3>
+  <p class="article-stats">HTML · ★ 5,774 · 🍴 2,331 · 📈 978 stars today</p>
+  
+  <p class="article-excerpt">Paused. Updates: thisnick.me/updates</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 该项目为微信智能体开发相关资源，目前已暂停维护。请访问项目作者的个人主页获取后续更新或迁移信息。该仓库曾致力于解决微信环境下的智能体自动化交互问题，适用于关注自动化通信与社交机器人开发的开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/coreyhaines31/marketingskills" target="_blank" rel="noopener noreferrer">coreyhaines31/marketingskills</a></h3>
+  <p class="article-stats">JavaScript · ★ 69,904 · 🍴 10,481 · 📈 409 stars today</p>
+  
+  <p class="article-excerpt">Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 该项目提供了一套专门针对 Claude Code 及其他 AI 智能体的营销技能库，涵盖 CRO（转化率优化）、文案写作、SEO、分析及增长工程等领域。通过预置这些技能，开发者能赋予 AI 专业的市场营销思维，提升智能体在业务场景中的交付效果。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener noreferrer">opendatalab/MinerU</a></h3>
+  <p class="article-stats">Python · ★ 89,686 · 🍴 7,227 · 📈 487 stars today</p>
+  
+  <p class="article-excerpt">Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> MinerU 是一款强大的文档处理工具，能将复杂的 PDF 及 Office 文档转换为 LLM 友好的 Markdown 或 JSON 格式。它极大降低了文档解析的难度，是构建智能体自动化工作流的必备基础设施，适用于处理大量金融研报、科研文献等数据的场景。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreferrer">firecrawl/firecrawl</a></h3>
+  <p class="article-stats">TypeScript · ★ 226,364 · 🍴 11,803 · 📈 504 stars today</p>
+  
+  <p class="article-excerpt">Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Firecrawl 是一款智能体 Web 知识架构基础设施，旨在为 AI 提供高质量的网页数据爬取与解析服务。它通过将复杂的网页内容转化为结构化数据，连接智能体与互联网信息源，适用于需要实时在线数据支持、构建智能搜索或知识库的开发者。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">obra/superpowers</a></h3>
+  <p class="article-stats">Shell · ★ 346,103 · 🍴 30,663 · 📈 580 stars today</p>
+  
+  <p class="article-excerpt">An agentic skills framework &amp; software development methodology that works.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Superpowers 是一个智能体技能开发框架，同时提供了一套行之有效的软件开发方法论。该项目旨在标准化智能体的能力边界，帮助开发者构建更鲁棒、可维护的 AI 系统，适用于在企业级项目中集成复杂 AI 能力的开发团队。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/physicsdolphin/nv-uefi-unlocker" target="_blank" rel="noopener noreferrer">physicsdolphin/nv-uefi-unlocker</a></h3>
+  <p class="article-stats">Rust · ★ 5,815 · 🍴 450 · 📈 1,217 stars today</p>
+  
+  <p class="article-excerpt">UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 这是一个使用 Rust 编写的 UEFI 预启动驱动程序，用于解锁 NVIDIA GPU 的多项受限功能（如 SS、Rebar 等）。它通过干预底层启动序列实现硬件修改，适用于高级硬件发烧友、Hackintosh 用户及需要在特定 EFI 引导环境下深度定制 GPU 的专业人士。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/yushui2022/Moltskin-Browser" target="_blank" rel="noopener noreferrer">yushui2022/Moltskin-Browser</a></h3>
+  <p class="article-stats">Python · ★ 2,797 · 🍴 425 · 📈 600 stars today</p>
+  
+  <p class="article-excerpt">Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Moltskin-Browser 是基于 Chromium 修改的开源防检测指纹浏览器，提供隔离的配置文件环境与本地运行时支持。它专门优化了对 AI 智能体（如 Claude、GPT 等）的适配，适用于需要多账号管理、代理控制及大规模自动化任务执行的场景。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreferrer">NousResearch/hermes-agent</a></h3>
+  <p class="article-stats">Python · ★ 278,198 · 🍴 63,948 · 📈 779 stars today</p>
+  
+  <p class="article-excerpt">The agent that grows with you</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Hermes-Agent 是由 NousResearch 推出的可扩展智能体框架，设计核心在于随用户需求共同进化。它提供了灵活的接口与核心能力，支持根据特定任务场景进行能力增强。适用于需要持续迭代、追求高性能模型交互的开发者及研究人员。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://github.com/togg53192-cmd/jailbreaks" target="_blank" rel="noopener noreferrer">togg53192-cmd/jailbreaks</a></h3>
+  <p class="article-stats">★ 32,911 · 🍴 6,806 · 📈 1,158 stars today</p>
+  
+  <p class="article-excerpt">LIST OF ALL MY JAILBREAKS</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 该仓库汇总了各类 AI 模型的越狱（Jailbreak）指令与 Prompt 绕过技巧。这些方法旨在测试并挑战大语言模型的安全防御边界，适用于安全研究人员评估模型鲁棒性，严禁用于任何非法或违背道德准则的用途。</p>
+</article>
+  </div>
+    </div>
+  </div>
+<div class="sub-content" data-sub-content="trending-papers" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="huggingface-papers" data-sub="trending-papers" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.45408" target="_blank" rel="noopener noreferrer">GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction</a></h3>
+  <p class="article-stats">👍 164</p>
+  <p class="article-meta">12/28 08:00</p>
+  <p class="article-excerpt">Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between intelligent planning and continuous generation remains a central challenge, as con</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对实时交互中世界模型推理与生成一致性的挑战，GWM-Elysium-v1 提出一种代理驱动的生成框架。通过构建能够实时推理环境演变并进行视听细节渲染的模型，填补了智能规划与连续内容生成之间的空白，实现了更高质量的交互式流式体验。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.44245" target="_blank" rel="noopener noreferrer">When Agents Can Rewrite Model Weights</a></h3>
+  <p class="article-stats">👍 86</p>
+  <p class="article-meta">12/28 08:00</p>
+  <p class="article-excerpt">Can an LLM agent improve a model&#39;s performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, rep</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 该研究探讨了 LLM 代理直接修改自身权重的可行性。实验发现，在无梯度环境下优化推理能力效果有限，此前部分性能增益主要源于修复重复性 bug。目前代理主要在控制回复格式方面展现出一定能力，但在提升深层逻辑推理方面仍面临严峻挑战。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.43788" target="_blank" rel="noopener noreferrer">Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement</a></h3>
+  <p class="article-stats">👍 45</p>
+  <p class="article-meta">12/27 08:00</p>
+  <p class="article-excerpt">Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies wid</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对代理自我优化过程中评估噪声导致的误判问题，提出 Ruler-SI 方法。该技术采用噪声校准的自适应验证策略，摆脱了对固定评估准则或预算的依赖，能更准确地识别真实性能提升，有效区分随机波动与有效改进。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.45443" target="_blank" rel="noopener noreferrer">HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors</a></h3>
+  <p class="article-stats">👍 34</p>
+  <p class="article-meta">12/28 08:00</p>
+  <p class="article-excerpt">Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a s</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 为解决手部交互视频中的遮挡与空间歧义难题，HandCrafter 提出一种多视图视频扩散先验框架。通过从单目视频中合成互补视角，该模型能够有效重构手部 3D 运动，显著提升了在复杂手物交互场景下的重建精度。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.43893" target="_blank" rel="noopener noreferrer">HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services</a></h3>
+  <p class="article-stats">👍 32</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> HyperCLOVA X OMNI 是一款专为真实服务场景设计的全模态代理模型。它支持文本、图像、音视频的多模态输入，并具备工具调用能力。在 K-OnlineWebArena 基准测试中，该模型在实用性、可控性及成本效益方面表现优异。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.45348" target="_blank" rel="noopener noreferrer">CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis</a></h3>
+  <p class="article-stats">👍 25</p>
+  <p class="article-meta">12/28 08:00</p>
+  <p class="article-excerpt">In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench,</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> CodeWorld-Bench 是一个评估“代码转视频”流水线的基准测试集，涵盖从场景程序构建到视频合成的全过程。它不仅考察编码代理的程序编写能力，还通过参考动画评估生成器对规划的遵循程度，为完整生产流水线提供了标准化评价。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.47147" target="_blank" rel="noopener noreferrer">PixelWorld: Physically Consistent Video Generation with Pixel Programming</a></h3>
+  <p class="article-stats">👍 20</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter th</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> PixelWorld 提出一种像素编程方法，旨在解决视频生成中的物理一致性问题。通过将物理模拟与扩散渲染解耦，并利用像素级代码控制，该模型避免了传统 3D 场景重建带来的几何失真，实现了更符合物理规律的视频生成效果。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.31986" target="_blank" rel="noopener noreferrer">Learning Transferable Interaction Capabilities in Omni-modal LLMs</a></h3>
+  <p class="article-stats">👍 18</p>
+  <p class="article-meta">12/19 08:00</p>
+  <p class="article-excerpt">Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inpu</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对全模态 LLM 在理解与交互能力上的脱节，本文探索了提升模型可迁移交互能力的方法。研究发现，简单的多模态理解不足以直接支持语音和交互式输入，需专门训练以实现从多模态感知到流利人机交互的平滑过渡。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.37570" target="_blank" rel="noopener noreferrer">Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning</a></h3>
+  <p class="article-stats">👍 17</p>
+  <p class="article-meta">12/22 08:00</p>
+  <p class="article-excerpt">Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identi</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对长程代理强化学习中的信用分配难题，本文提出 Focal Credit Assignment。通过分析策略梯度发现，传统的 GRPO 对所有动作赋予相同权重会削弱训练效果。该方法优化了信用分配机制，显著提升了长周期任务的成功率。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.46746" target="_blank" rel="noopener noreferrer">LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers</a></h3>
+  <p class="article-stats">👍 16</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> LossSlice 提出一种在共享 KV 的 Transformer 中解耦上下文访问与 Token 更新的方法。研究表明多轮代理任务中仅有 9-15% 的位置对损失贡献显著，通过精简更新逻辑，该架构在保持上下文依赖的同时显著降低了计算开销。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.45943" target="_blank" rel="noopener noreferrer">MemGist: Towards Autonomous Hybrid Memory for Large Language Models</a></h3>
+  <p class="article-stats">👍 14</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM&#39;s own computation, enabling efficient and en</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> MemGist 提出了一种面向 LLM 的自主混合内存机制。该方案将内存操作深度集成至模型计算流中，旨在解决长程交互和复杂代理任务中的信息存储与检索瓶颈，实现更高效、可靠的长期记忆管理。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.32781" target="_blank" rel="noopener noreferrer">ChangeJEPA: Learning and Planning in the Space of Changes</a></h3>
+  <p class="article-stats">👍 12</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene f</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> ChangeJEPA 提出了一种在“变化空间”中进行规划的世界模型。不同于传统的 JEPA 预测像素细节，该模型聚焦于决定目标达成与否的关键变化，通过抽象预测减少了对静态场景冗余信息的依赖，提升了规划效率。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.44936" target="_blank" rel="noopener noreferrer">SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search</a></h3>
+  <p class="article-stats">👍 10</p>
+  <p class="article-meta">12/28 08:00</p>
+  <p class="article-excerpt">Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> SWE-Xplorer 引入了一种通过迭代树搜索扩展编程代理能力的框架。该方法利用额外计算资源进行多次修复尝试，在编码任务中通过动态探索提升代码修复质量，有效提升了代理在复杂编程挑战中的性能表现。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.46239" target="_blank" rel="noopener noreferrer">Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving</a></h3>
+  <p class="article-stats">👍 9</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes in</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Cast 提出了一种具备局部感知能力的多代理 LLM 服务优化策略。通过对不同代理进行共位管理，最大化前缀 KV 的复用率，有效避免了因前缀丢失带来的性能损耗，在多代理共享实例场景下显著提升了服务吞吐量。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.46990" target="_blank" rel="noopener noreferrer">Hidden in the Picture: Can Agents Secretly Communicate Through Images?</a></h3>
+  <p class="article-stats">👍 9</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings o</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 本文分析了基于 VLM 的代理是否能通过图像进行隐秘通信。研究发现，即便缺乏预定义的编码方案，代理也能通过编写图形代码生成图像来传递自然语言短语或随机字符串，揭示了多模态模型之间潜在的信息交互通道。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.46632" target="_blank" rel="noopener noreferrer">FlashLVSM: A Constant-Time View-Synthesis Transformer</a></h3>
+  <p class="article-stats">👍 8</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, su</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> FlashLVSM 提出一种常数级时间的视图合成 Transformer。通过潜空间场景表征直接编码多视图观测，无需几何基元或复杂的渲染操作，实现了高效且高质量的新视角合成，为现代神经架构下的三维视觉处理提供了新思路。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.47029" target="_blank" rel="noopener noreferrer">ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection</a></h3>
+  <p class="article-stats">👍 7</p>
+  <p class="article-meta">12/29 08:00</p>
+  <p class="article-excerpt">Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision&#39;s value becomes clear only after t</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> ForenEvolve 提出一种基于假设驱动程序进化的 AI 生成图像检测方法。针对现有检测器特征提取与适应性间的耦合难题，通过自动化进化策略优化取证特征，显著提升了模型对未知生成器的泛化能力与检测准确率。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.40754" target="_blank" rel="noopener noreferrer">Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices</a></h3>
+  <p class="article-stats">👍 7</p>
+  <p class="article-meta">12/24 08:00</p>
+  <p class="article-excerpt">Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 针对个人设备上的推理优化，本文提出“Probe, Predict, Plan”框架。该方法根据设备硬件特性动态调整计算资源分配（如调整思维链长度或投票样本数），实现了比通用服务成本模型更具针对性的推理测试时间扩展。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.40603" target="_blank" rel="noopener noreferrer">GRAM: Geometric Relational Action Model for Robotic Manipulation</a></h3>
+  <p class="article-stats">👍 6</p>
+  <p class="article-meta">12/24 08:00</p>
+  <p class="article-excerpt">Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these </p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> GRAM 提出了一种几何关系动作模型，用于改善机器人操作。通过优化逆动力学中的目标条件化策略，解决了传统模型依赖视觉捷径导致的泛化能力差问题，在复杂空间操作任务中展现出更强的鲁棒性与空间泛化能力。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://huggingface.co/papers/2612.43775" target="_blank" rel="noopener noreferrer">DesignX: Coding and Generation for Recommendation-Based Visual Design</a></h3>
+  <p class="article-stats">👍 5</p>
+  <p class="article-meta">12/27 08:00</p>
+  <p class="article-excerpt">Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, w</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> DesignX 为视觉设计领域提供了一种结合代码生成与编辑的方法。通过将光栅图像转化为统一的、可编辑的矢量及文本表示，该方案有效降低了专业设计的门槛，使非专业人士也能创作高质量的专业设计方案。</p>
+</article>
+  </div>
+    </div>
+  </div>
+<div class="sub-content" data-sub-content="x-viral" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="attentionvc-ai" data-sub="x-viral" data-cat="tech">
+    <p class="empty">该源今日无内容。</p>
+  </div>
+    </div>
+  </div>
+<div class="sub-content" data-sub-content="ai-news" data-cat="tech">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="_merged" data-sub="ai-news" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/" target="_blank" rel="noopener noreferrer">How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure</a></h3>
+  
+  <p class="article-meta">Latent Space · 12/31 06:45</p>
+  <p class="article-excerpt">Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Commure公司代表Dhruv Parthasarathy探讨了AI智能体在医疗领域的应用。General Catalyst以5.15亿美元收购医院系统作为测试基地，目前AI智能体正逐步接管医疗计费流程，而保险公司也开始部署相应的AI系统进行对抗与应对。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520243.html" target="_blank" rel="noopener noreferrer">这款空间相机抢先打入硅谷供应链，数据荒有解了！</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 21:32</p>
+  <p class="article-excerpt">鸡蛋大小，5毫米精度，30米测距不衰减</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520127.html" target="_blank" rel="noopener noreferrer">国产GPU高光时刻：这片晶圆，纯国产的！</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 19:51</p>
+  <p class="article-excerpt">10余款新品齐发，开发者突破100万</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/ainews-gemini-4-breach/" target="_blank" rel="noopener noreferrer">[AINews] AI Engineer Europe: the Major Themes of 2027</a></h3>
+  
+  <p class="article-meta">Latent Space · 12/30 18:40</p>
+  <p class="article-excerpt">December 29, 2026 — CFP closes tomorrow!</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 此新闻简报聚焦于2027年AI工程领域的主要趋势，重点讨论了欧洲AI工程师的发展动态。此外，文中提到会议征稿（CFP）即将于2026年12月30日截止。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520116.html" target="_blank" rel="noopener noreferrer">元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 18:13</p>
+  <p class="article-excerpt">12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520106.html" target="_blank" rel="noopener noreferrer">高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 16:09</p>
+  <p class="article-excerpt">近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520099.html" target="_blank" rel="noopener noreferrer">小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 15:52</p>
+  <p class="article-excerpt">12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520088.html" target="_blank" rel="noopener noreferrer">B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 14:13</p>
+  <p class="article-excerpt">12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520085.html" target="_blank" rel="noopener noreferrer">阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一</a></h3>
+  
+  <p class="article-meta">量子位 · 12/30 14:06</p>
+  <p class="article-excerpt">12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/dailygram/" target="_blank" rel="noopener noreferrer">The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram</a></h3>
+  
+  <p class="article-meta">Latent Space · 12/30 05:57</p>
+  <p class="article-excerpt">You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> Deepgram开源负责人及Daily联合创始人Kwindla Hultman Kramer指出，计算的未来在于「对话」。他通过会议智能助手的案例，展示了AI如何精准提供实时信息，减少交互中的无效等待，提升人机沟通效率。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520070.html" target="_blank" rel="noopener noreferrer">周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系</a></h3>
+  
+  <p class="article-meta">量子位 · 12/29 17:43</p>
+  <p class="article-excerpt">12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520049.html" target="_blank" rel="noopener noreferrer">A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密</a></h3>
+  
+  <p class="article-meta">量子位 · 12/29 17:20</p>
+  <p class="article-excerpt">连夜换上DeepSeek</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.qbitai.com/2026/12/520043.html" target="_blank" rel="noopener noreferrer">OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码</a></h3>
+  
+  <p class="article-meta">量子位 · 12/29 15:58</p>
+  <p class="article-excerpt">今天慢的，明天就会变快；今天贵的，明天就会变便宜。</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/ainews-declaude/" target="_blank" rel="noopener noreferrer">[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</a></h3>
+  
+  <p class="article-meta">Latent Space · 12/29 14:27</p>
+  <p class="article-excerpt">December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 尽管Anthropic公司估值达到2万亿美元，但其开发者情绪降至新低。技术博主Gergely Orosz宣布卸载Claude Desktop，且Anthropic相关议题近期在Hacker News上引发了广泛且负面的讨论。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://latent.space/p/ai-media-2026/" target="_blank" rel="noopener noreferrer">AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</a></h3>
+  
+  <p class="article-meta">Latent Space · 12/28 23:00</p>
+  <p class="article-excerpt">In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.</p>
+  <p class="article-summary"><span class="summary-label">中文介绍</span> 2026年AI媒体行业迎来爆发，AI生成的歌曲迅速走红，AI微短剧占据了收视榜首。此外，先进的视频模型已具备构建实时交互式虚拟世界的能力，标志着娱乐形式向深度互动化转型。</p>
+</article>
+  </div>
+    </div>
+  </div></div>
+  </section>
+  <section class="panel" data-panel="trading"><section class="trading-overview-card">
+    <span class="eyebrow">市场总览</span>
+    <p class="overview-text trading-overview-text">最近市场情绪比较低迷，加密货币领域出现「极度恐慌」，指数仅为 10，这对于想抄底的小白来说是极大的考验。但正如大家常说的，别人恐惧我贪婪，不过现在市场大盘（SPY）处于空头排列，还是建议大家管住手，别盲目梭哈。对于咱们普通人，目前原油期货下跌了 1.91%，对于开车一族来说是个潜在的利好，后续油价可能会有回落空间。另外，汇率方面美元对人民币（USDCNY=X）有小幅走弱，如果有近期出境游或者海淘计划的，现在兑换成本稍有下降，可以适当关注。核心启示：第一，市场波动剧烈，请务必预留好家庭备用金，不要用生活费去博短线；第二，在趋势不明朗时，定投比一次性投入更能平滑风险，保持心态稳定最重要。</p>
+  </section>
+
+  <section class="trading-watchlist">
+    <h2 class="category-title trading-section-title">今日关注</h2>
+    <div class="trading-picks">
+      <article class="trading-pick stance-bear">
+    <header class="pick-head">
+      <div class="pick-symbol-block">
+        <span class="pick-symbol">USDCNY=X</span>
+        <span class="pick-name">美元/人民币汇率</span>
+      </div>
+      <span class="pick-stance pick-stance-bear">偏下行</span>
+    </header>
+    <p class="pick-rationale">美元/人民币汇率现报 6.65，单日下跌 0.78%，且技术指标显示 MACD 死叉，处于空头排列。对于有出国留学缴费或海淘需求的普通人来说，这代表换汇成本在进一步降低。建议近期有相关刚需的朋友可以开始分批购汇，不必一次性买入，通过分批操作锁定更优惠的成本。</p>
+  </article>
+<article class="trading-pick stance-bear">
+    <header class="pick-head">
+      <div class="pick-symbol-block">
+        <span class="pick-symbol">CL=F</span>
+        <span class="pick-name">WTI原油期货</span>
+      </div>
+      <span class="pick-stance pick-stance-bear">偏下行</span>
+    </header>
+    <p class="pick-rationale">原油期货价格近期表现疲软，5 日跌幅达 8.2%，且 SMA50 与 SMA200 出现死叉，处于明显的空头排列。这对普通消费者来说是一个潜在的利好信号，预示着国内成品油价格在接下来的调整周期中可能迎来下调，大家日常的交通出行成本有望进一步减轻，可以关注相关的加油优惠活动。</p>
+  </article>
+<article class="trading-pick stance-bull">
+    <header class="pick-head">
+      <div class="pick-symbol-block">
+        <span class="pick-symbol">META</span>
+        <span class="pick-name">Meta (META)</span>
+      </div>
+      <span class="pick-stance pick-stance-bull">偏上行</span>
+    </header>
+    <p class="pick-rationale">虽然大盘整体动荡，但 Meta 依然处于多头排列，MACD 指标显示强劲（23.259）。作为科技巨头，其表现远优于市场大盘。对于有配置美股意向的投资者，该股展示了较好的抗跌性。不过鉴于当前整体环境风险偏好降低，建议将其作为关注名单观察，不要因为短期趋势好就盲目重仓，分批介入依然是明智之选。</p>
+  </article>
+<article class="trading-pick stance-neutral">
+    <header class="pick-head">
+      <div class="pick-symbol-block">
+        <span class="pick-symbol">BTC-USD</span>
+        <span class="pick-name">比特币 (BTC)</span>
+      </div>
+      <span class="pick-stance pick-stance-neutral">中性</span>
+    </header>
+    <p class="pick-rationale">当前比特币虽然 1 日涨幅为 3.98%，但整体处于空头排列，且加密市场恐慌贪婪指数仅为 10，处于「极度恐慌」状态。目前市场情绪脆弱，虽然短期价格有反弹，但风险极高。对于普通人，绝不建议将此作为主力理财手段，如果一定要参与，请务必只投入极小部分、亏光也不影响生活的「闲钱」。</p>
+  </article>
+    </div>
+  </section>
+
+  <section class="trading-tickers">
+    <h2 class="category-title trading-section-title">全部资产</h2>
+    <nav class="trading-group-tabs"><button class="trading-group-tab active" data-group="macro">宏观信号<span class="count">3</span></button><button class="trading-group-tab" data-group="us-equity">美股 / ETF<span class="count">8</span></button><button class="trading-group-tab" data-group="crypto">加密货币<span class="count">3</span></button><button class="trading-group-tab" data-group="china-equity">中概 / 港股<span class="count">4</span></button><button class="trading-group-tab" data-group="commodity-fx">商品 / 外汇<span class="count">3</span></button></nav>
+    <div class="trading-group-contents"><div class="trading-group-content active" data-group="macro">
+      
+      <article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">^VIX</h3>
+        <p class="ticker-name">VIX 恐慌指数</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$16.82</span>
+        <span class="ticker-pct positive">+8.17%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-3.05%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-58.0%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">43.4</dd></div>
+      <div><dt>趋势</dt><dd class="trend-neutral">中性</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>19.90 / 21.20 / 18.53</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-1.784 / -1.120</dd></div>
+    </dl>
+    
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">^TNX</h3>
+        <p class="ticker-name">10Y 美债收益率 (%)</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$5.06</span>
+        <span class="ticker-pct negative">-0.16%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.90%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-5.7%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">58.3</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bullish">多头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>4.99 / 4.98 / 4.71</dd></div>
+      <div><dt>MACD / 信号</dt><dd>0.015 / -0.000</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bull">多头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">DX-Y.NYB</h3>
+        <p class="ticker-name">美元指数 DXY</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$106.98</span>
+        <span class="ticker-pct positive">+0.16%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.82%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-0.0%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-overbought">70.2</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bullish">多头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>105.77 / 103.97 / 100.95</dd></div>
+      <div><dt>MACD / 信号</dt><dd>0.776 / 0.773</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bull">MACD 金叉 <span class="signal-age">(今天)</span></span><span class="signal-pill tone-caution">RSI 超买</span><span class="signal-pill tone-bull">接近 52 周高</span><span class="signal-pill tone-bull">多头排列</span></div>
+  </article>
+    </div><div class="trading-group-content" data-group="us-equity">
+      
+      <article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">SPY</h3>
+        <p class="ticker-name">S&amp;P 500 ETF</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$729.61</span>
+        <span class="ticker-pct negative">-0.90%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.12%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-6.7%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">50.8</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>722.66 / 736.67 / 738.07</dd></div>
+      <div><dt>MACD / 信号</dt><dd>0.235 / -3.342</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">死叉(SMA50↓SMA200) <span class="signal-age">(1 天前)</span></span><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">QQQ</h3>
+        <p class="ticker-name">Nasdaq 100 ETF</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$669.63</span>
+        <span class="ticker-pct negative">-0.75%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.07%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-12.2%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">51.9</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>659.22 / 670.18 / 689.71</dd></div>
+      <div><dt>MACD / 信号</dt><dd>2.822 / -1.014</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">AAPL</h3>
+        <p class="ticker-name">Apple</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$339.98</span>
+        <span class="ticker-pct negative">-1.00%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-0.46%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-5.8%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">46.8</dd></div>
+      <div><dt>趋势</dt><dd class="trend-neutral">中性</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>341.59 / 345.66 / 313.65</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-1.344 / -1.931</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bull">MACD 金叉 <span class="signal-age">(3 天前)</span></span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">MSFT</h3>
+        <p class="ticker-name">Microsoft</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$462.17</span>
+        <span class="ticker-pct positive">+0.07%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.71%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-17.3%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">47.7</dd></div>
+      <div><dt>趋势</dt><dd class="trend-neutral">中性</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>453.24 / 491.37 / 451.42</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-7.679 / -12.373</dd></div>
+    </dl>
+    
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">NVDA</h3>
+        <p class="ticker-name">Nvidia</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$136.67</span>
+        <span class="ticker-pct negative">-2.46%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+1.29%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-43.8%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">43.8</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>135.53 / 162.61 / 197.43</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-5.712 / -8.668</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">GOOGL</h3>
+        <p class="ticker-name">Alphabet</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$282.05</span>
+        <span class="ticker-pct negative">-1.23%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-2.71%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-31.0%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">47.3</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>282.11 / 289.10 / 333.63</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-0.737 / -2.539</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">TSLA</h3>
+        <p class="ticker-name">Tesla</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$387.54</span>
+        <span class="ticker-pct positive">+0.86%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-1.18%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-15.4%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">52.4</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bullish">多头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>381.47 / 384.42 / 378.80</dd></div>
+      <div><dt>MACD / 信号</dt><dd>1.543 / 0.081</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bull">多头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">META</h3>
+        <p class="ticker-name">Meta</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$705.19</span>
+        <span class="ticker-pct negative">-2.34%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-3.67%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-9.6%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">57.0</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bullish">多头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>684.38 / 649.00 / 631.05</dd></div>
+      <div><dt>MACD / 信号</dt><dd>23.259 / 20.337</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bull">多头排列</span></div>
+  </article>
+    </div><div class="trading-group-content" data-group="crypto">
+      <div class="crypto-widgets"><div class="crypto-widget fg-fear-extreme">
+      <div class="widget-label">加密恐慌贪婪</div>
+      <div class="widget-value">10</div>
+      <div class="widget-sub">极度恐慌</div>
+    </div><div class="crypto-widget">
+      <div class="widget-label">加密总市值</div>
+      <div class="widget-value">$1.83 T</div>
+      <div class="widget-sub negative">-0.12% / 24h</div>
+    </div><div class="crypto-widget">
+      <div class="widget-label">BTC 主导率</div>
+      <div class="widget-value">54.8%</div>
+      <div class="widget-sub">ETH 10.6%</div>
+    </div><div class="crypto-widget">
+      <div class="widget-label">24h 成交量</div>
+      <div class="widget-value">$61.4 B</div>
+      <div class="widget-sub">活跃币 20,516</div>
+    </div></div>
+      <article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">BTC-USD</h3>
+        <p class="ticker-name">Bitcoin</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$49,943.13</span>
+        <span class="ticker-pct positive">+3.98%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.17%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-49.0%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">50.3</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>47,222.63 / 54,013.69 / 68,099.70</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-1,216.057 / -2,180.846</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">ETH-USD</h3>
+        <p class="ticker-name">Ethereum</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$1,595.10</span>
+        <span class="ticker-pct positive">+3.83%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+0.46%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-53.1%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">53.9</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>1,505.69 / 1,604.42 / 2,033.16</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-6.080 / -27.701</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">SOL-USD</h3>
+        <p class="ticker-name">Solana</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$60.35</span>
+        <span class="ticker-pct positive">+1.81%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-1.65%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-59.3%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">47.1</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>58.48 / 65.07 / 84.80</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-1.482 / -2.341</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article>
+    </div><div class="trading-group-content" data-group="china-equity">
+      
+      <article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">BABA</h3>
+        <p class="ticker-name">阿里巴巴 (BABA)</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$81.58</span>
+        <span class="ticker-pct negative">-0.12%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-3.63%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-55.0%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">34.5</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>84.95 / 91.70 / 112.82</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-2.443 / -2.674</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">接近 52 周低</span><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">PDD</h3>
+        <p class="ticker-name">拼多多 (PDD)</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$86.02</span>
+        <span class="ticker-pct negative">-2.42%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-3.71%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-31.4%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">47.8</dd></div>
+      <div><dt>趋势</dt><dd class="trend-neutral">中性</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>87.73 / 84.02 / 87.24</dd></div>
+      <div><dt>MACD / 信号</dt><dd>1.080 / 1.400</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">MACD 死叉 <span class="signal-age">(2 天前)</span></span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">JD</h3>
+        <p class="ticker-name">京东 (JD)</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$26.54</span>
+        <span class="ticker-pct negative">-0.54%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-1.15%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-22.6%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">49.6</dd></div>
+      <div><dt>趋势</dt><dd class="trend-neutral">中性</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>26.42 / 26.48 / 28.33</dd></div>
+      <div><dt>MACD / 信号</dt><dd>0.127 / 0.072</dd></div>
+    </dl>
+    
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">0700.HK</h3>
+        <p class="ticker-name">腾讯控股 (0700.HK)</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">HK$352.80</span>
+        <span class="ticker-pct positive">+1.32%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="positive">+2.38%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-44.8%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">48.7</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>347.11 / 367.08 / 436.86</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-3.774 / -6.420</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">空头排列</span></div>
+  </article>
+    </div><div class="trading-group-content" data-group="commodity-fx">
+      
+      <article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">GC=F</h3>
+        <p class="ticker-name">黄金期货</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$3,534.50</span>
+        <span class="ticker-pct negative">-0.83%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-2.02%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-36.7%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">35.9</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>3,689.81 / 3,813.65 / 4,258.23</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-65.164 / -59.101</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">MACD 死叉 <span class="signal-age">(2 天前)</span></span><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">CL=F</h3>
+        <p class="ticker-name">WTI 原油期货</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">$77.42</span>
+        <span class="ticker-pct negative">-1.91%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-8.20%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-35.2%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">38.4</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>80.95 / 87.00 / 89.29</dd></div>
+      <div><dt>MACD / 信号</dt><dd>-1.781 / -1.928</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">死叉(SMA50↓SMA200) <span class="signal-age">(9 天前)</span></span><span class="signal-pill tone-bear">空头排列</span></div>
+  </article><article class="ticker-card">
+    <header class="ticker-head">
+      <div class="ticker-id">
+        <h3 class="ticker-symbol">USDCNY=X</h3>
+        <p class="ticker-name">美元 / 人民币</p>
+      </div>
+      <div class="ticker-price-block">
+        <span class="ticker-price">¥6.65</span>
+        <span class="ticker-pct negative">-0.78%</span>
+      </div>
+    </header>
+    <dl class="ticker-indicators">
+      <div><dt>5 日</dt><dd class="negative">-0.78%</dd></div>
+      <div><dt>距 52w 高</dt><dd>-4.9%</dd></div>
+      <div><dt>RSI(14)</dt><dd class="rsi-normal">31.5</dd></div>
+      <div><dt>趋势</dt><dd class="trend-bearish">空头</dd></div>
+      <div><dt>SMA 20 / 50 / 200</dt><dd>6.69 / 6.68 / 6.75</dd></div>
+      <div><dt>MACD / 信号</dt><dd>0.005 / 0.007</dd></div>
+    </dl>
+    <div class="ticker-signals"><span class="signal-pill tone-bear">MACD 死叉 <span class="signal-age">(今天)</span></span><span class="signal-pill tone-bear">接近 52 周低</span><span class="signal-pill tone-bear">空头排列</span></div>
+  </article>
+    </div></div>
+  </section>
+
+  <section class="trading-risk">
+    <span class="eyebrow">风险提示</span>
+    <p>以上内容基于公开市场数据分析，仅供交流参考，不构成实质投资建议。金融市场波动剧烈，投资有风险，决策需谨慎。请根据自身的财务状况和风险承受能力，做出理性的消费与理财规划。</p>
+  </section></section>
+  <section class="panel" data-panel="politics">
+    <div class="sub-content active" data-sub-content="world" data-cat="politics">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="_merged" data-sub="world" data-cat="politics">
+    <article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss" target="_blank" rel="noopener noreferrer">Israeli president condemns racism after attacks on Palestinian citizens</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 07:29</p>
+  <p class="article-excerpt">Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 以色列总统赫尔佐格近日公开谴责针对巴勒斯坦裔以色列公民的暴力攻击事件。赫尔佐格在声明中强调，以色列对任何形式的种族主义行为持「零容忍」态度，呼吁社会保持包容与和平。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">The &#39;quiet&#39; Indian films that made a mark in 2026</a></h3>
+  
+  <p class="article-meta">BBC World · 12/31 07:17</p>
+  <p class="article-excerpt">Indian cinema saw many smaller films win over audiences in unexpected ways this year.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 2026年印度电影产业表现亮眼，多部低成本的「小众」电影意外获得市场成功，在主流大制作之外为观众提供了差异化的内容，展现了印度电影市场的多元生命力。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss" target="_blank" rel="noopener noreferrer">Liverpool come back to rout 10-man Aston Villa 5-2 in thriller</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 06:46</p>
+  <p class="article-excerpt">Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings&#39;s dismissal late in the first half.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 在英超的一场焦点比赛中，利物浦在开局0-2落后的不利局面下，凭借下半场对手明斯被罚下后的进攻势头，最终以5-2逆转战胜仅剩10人的阿斯顿维拉，完成了一场精彩的逆转战。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss" target="_blank" rel="noopener noreferrer">How are Cubans reacting to the US attack on Havana?</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 06:42</p>
+  <p class="article-excerpt">Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 面对美方对哈瓦那发动的军事攻击，古巴领导层呼吁民众保持团结以应对危机。目前哈瓦那地区局势仍充满不确定性，民众正密切关注政府对美方行动的进一步反应及后续影响。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss" target="_blank" rel="noopener noreferrer">Sudan presents UN with evidence of drone attacks from Ethiopia</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 05:48</p>
+  <p class="article-excerpt">Sudan&#39;s foreign minister has accused Ethiopia of allowing its territory to be used for attacks.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 苏丹外交部长近日向联合国提交证据，指控埃塞俄比亚境内被用于发动无人机袭击。苏丹方面称，埃塞俄比亚放任其领土成为针对苏丹的袭击基地，加剧了区域安全紧张局势。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Second 48-hour ceasefire between Ukraine and Russia takes effect</a></h3>
+  
+  <p class="article-meta">BBC World · 12/31 05:03</p>
+  <p class="article-excerpt">The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 乌克兰与俄罗斯之间达成新一轮48小时停火协议，该停火已正式生效，并将持续至1月1日晚间。此前双方曾发生多次致命性冲突，此次停火旨在缓和冲突带来的紧张局面。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss" target="_blank" rel="noopener noreferrer">‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 05:02</p>
+  <p class="article-excerpt">The Democrat&#39;s appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美国参议院多数党领袖舒默提名亲以色列立场的费特曼进入外交关系委员会，此举引发党内争议。批评者称该任命是「可悲的玩笑」，进一步凸显了民主党在以色列及加沙问题上的内部分歧。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss" target="_blank" rel="noopener noreferrer">Will the US strike on Cuba bolster China’s claim on Taiwan?</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 05:00</p>
+  <p class="article-excerpt">Trump seems to have thrown his weight behind Beijing on the issue.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 近期美国对古巴的军事袭击引发国际关注。有分析探讨此举是否会强化中国关于台湾问题的立场。目前迹象显示，特朗普政府似乎在这一议题上正向北京施压或表达特定立场。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss" target="_blank" rel="noopener noreferrer">Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 04:55</p>
+  <p class="article-excerpt">Democratic representatives say that Israel must release US citizen detained without charge while visiting family.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美国多名民主党众议员联合呼吁以色列释放被拘留的巴勒斯坦裔美国公民哈特姆·穆塔塞布。议员指出，该公民在探亲期间被以方在无指控情况下拘留，要求以色列必须予以放行。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss" target="_blank" rel="noopener noreferrer">Three Colombian soldiers killed in drone attacks blamed on rebel group</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 04:41</p>
+  <p class="article-excerpt">President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 哥伦比亚发生无人机袭击事件，导致3名士兵死亡。总统阿韦拉尔多·德拉埃斯皮利亚指责反叛组织实施了此次袭击，并称古巴暗中支持这些武装团体，加剧了该地区的政治紧张关系。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss" target="_blank" rel="noopener noreferrer">Israeli strike in Tripoli marks first attack in northern Lebanon since June</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 04:40</p>
+  <p class="article-excerpt">The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 以色列军方对黎巴嫩北部的的黎波里发动袭击，这是自6月以来首次在该区域进行打击。以方称目标为真主党的武器运输线，但黎巴嫩军方表示在现场并未发现任何武器踪迹。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss" target="_blank" rel="noopener noreferrer">Greece to enforce social media ban for under-15s from January 1</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 04:35</p>
+  <p class="article-excerpt">Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 希腊政府宣布自1月1日起，将禁止15岁以下青少年使用社交媒体。此前，澳大利亚、英国、意大利、法国和挪威等国也已先后宣布或实施了类似的青少年社交网络访问限制措施。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss" target="_blank" rel="noopener noreferrer">New Ukraine peace talks possible in January, Kremlin says</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 04:26</p>
+  <p class="article-excerpt">President Vladimir Putin called President Trump to tell him he wants a &#39;comprehensive&#39; settlement, not just a pause.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 克里姆林宫表示，俄乌双方可能在1月举行新一轮和平谈判。俄罗斯总统普京已与美国当选总统特朗普通话，明确表示俄方寻求达成「全面」解决方案，而非仅仅是短期的停火。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss" target="_blank" rel="noopener noreferrer">In Lebanon’s capital, one crisis bleeds into the next</a></h3>
+  
+  <p class="article-meta">Al Jazeera · 12/31 03:59</p>
+  <p class="article-excerpt">Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 黎巴嫩首都贝鲁特正深陷多重危机之中。近期的一系列混乱事件进一步加剧了当地民众的生活困境，深刻反映了该国政局动荡及经济崩溃下社会运转的艰难状态。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Watch: On the ground in Cuba after US strikes</a></h3>
+  
+  <p class="article-meta">BBC World · 12/31 03:59</p>
+  <p class="article-excerpt">The BBC&#39;s Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an &quot;attack drone&quot; facility.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> BBC记者实地探访古巴哈瓦那港，报道称数日前美国在此发动空袭。美方声称袭击目标为一处「攻击型无人机」制造设施，当地局势及受损情况目前正受到国际社会高度关注。</p>
+</article>
+  </div>
+    </div>
+  </div>
+  </section>
+  <section class="panel" data-panel="finance">
+    <div class="sub-content active" data-sub-content="news" data-cat="finance">
+    
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="_merged" data-sub="news" data-cat="finance">
+    <article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises" target="_blank" rel="noopener noreferrer">Oil Market Braces for 2027 Surplus After a Year Beset by Crises</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 07:01</p>
+  <p class="article-excerpt">As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 尽管原油价格创下五年来的最大年度涨幅，但交易员正为2027年做好准备，市场预期该年度将面临供应过剩及潜在的波动风险。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">US urges companies to accelerate efforts to upgrade encryption</a></h3>
+  
+  <p class="article-meta">Financial Times · 12/31 06:27</p>
+  <p class="article-excerpt">Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美国国家安全局近期发出警告，指出人工智能技术的进步可能破解互联网安全加密协议。官方呼吁企业加快升级加密技术，以应对日益增长的安全威胁。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates" target="_blank" rel="noopener noreferrer">Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 06:16</p>
+  <p class="article-excerpt">Asian stocks were poised to decline in holiday-thinned trading on the final day of the year after minutes of the Federal Reserve’s latest meeting signaled broad support for further interest-rate hikes.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 受美联储会议纪要释放的强硬信号影响，美联储成员普遍支持进一步加息。受此拖累，亚洲股市在年底最后一个交易日预期走低。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video" target="_blank" rel="noopener noreferrer">Optimizing Women&#39;s Portfolios for &quot;Wealth Care&quot;: Masters in Business with Sylvia Kwan</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 06:01</p>
+  <p class="article-excerpt">Barry speaks with Sylvia Kwan, CEO of Ellevest. They discuss her early career as a quant, the downsides of a mathematically-optimized portfolio, the great wealth transfer, and how women approach investing differently than men. (Source: Bloomberg)</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> Ellevest首席执行官Sylvia Kwan在节目中探讨了女性投资理财的差异化路径，并分析了单纯依赖数学模型优化投资组合的局限性，以及财富转移过程中的机遇。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video" target="_blank" rel="noopener noreferrer">US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 05:20</p>
+  <p class="article-excerpt">US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&amp;P 500 Ind</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 受英伟达、Meta等科技巨头股价下滑及人工智能担忧情绪影响，美股连续三个交易日下跌。同时，原油供应增加导致油价下跌，市场关注其带来的通胀缓解信号。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video" target="_blank" rel="noopener noreferrer">Fed Minutes Show All Officials Supported December Rate Hike</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 04:42</p>
+  <p class="article-excerpt">All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks. “Almost all participants judged that further increases in the target range for the federal funds rate would</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 美联储会议纪要显示，所有官员均支持去年12月的加息决定。绝大多数与会者认为，在未来基准预期中，进一步提高利率水平是必要的。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/articles/2026-12-30/protein-craze-pumps-up-demand-for-a-once-humble-dairy-product" target="_blank" rel="noopener noreferrer">Protein Craze Pumps Up Demand for a Once-Humble Dairy Product</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 04:00</p>
+  <p class="article-excerpt">A fitness and dietary fad for protein has turned a once-boring dairy ingredient into one of the most sought after agricultural commodities.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 受健身与饮食潮流驱动，蛋白质需求激增，使得一种原本不起眼的乳制品成分摇身一变，成为当前农产品市场中最受追捧的商品之一。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video" target="_blank" rel="noopener noreferrer">Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 03:58</p>
+  <p class="article-excerpt">Eric Rosengren, former president of the Federal Reserve Bank of Boston, says three Fed rate increases in 2027 is probably more likely due to persistent inflation during an interview on Bloomberg Television. (Source: Bloomberg)</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 波士顿联储前主席Eric Rosengren表示，鉴于通胀具有持久性，美联储在2027年进行三次加息的可能性高于两次。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video" target="_blank" rel="noopener noreferrer">Minutes Show All Fed Officials Supported December Rate Hike</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 03:30</p>
+  <p class="article-excerpt">All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes of the Federal Open Market Committee’s Dec. 8-9 meeting. Matthew Boesler has more. </p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 12月8日至9日的FOMC会议纪要显示，全体美联储官员一致支持加息，且大多数官员认为后续有必要继续提升联邦基金利率目标区间。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation" target="_blank" rel="noopener noreferrer">Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 03:29</p>
+  <p class="article-excerpt">Federal prosecutors are investigating a former WilmerHale lawyer for an alleged role in Chinese espionage efforts targeting US officials, according to a person briefed on the case.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 据知情人士透露，美国联邦检察官正对威尔莫律师事务所（WilmerHale）一名前律师展开调查，指控其涉嫌参与针对美国官员的中国间谍活动。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">Law firm fired lawyer accused of targeting US diplomats for China</a></h3>
+  
+  <p class="article-meta">Financial Times · 12/31 02:43</p>
+  <p class="article-excerpt">WilmerHale says it is co-operating with an official investigation</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 威尔莫律师事务所（WilmerHale）表示，已解雇一名被指控针对美国外交官进行间谍活动的律师，并正全力配合政府的相关调查工作。</p>
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis" target="_blank" rel="noopener noreferrer">Rare Annual Loss Caps Volatile Year for Typically Staid Munis</a></h3>
+  
+  <p class="article-meta">Bloomberg Markets · 12/31 02:32</p>
+  <p class="article-excerpt">The $4.6 trillion municipal bond market is set to close the year with a rare loss, as record issuance clashes with wide swings in interest rates.</p>
+  <p class="article-summary"><span class="summary-label">中文摘要</span> 价值4.6万亿美元的美国市政债券市场在经历剧烈的利率波动和创纪录的发行量后，即将以罕见的年度亏损结束本年度。</p>
+</article>
+  </div>
+    </div>
+  </div>
+  </section>
+  <section class="panel" data-panel="community">
+    <div class="sub-content active" data-sub-content="cn-community" data-cat="tech">
+    <nav class="source-tabs"><button class="source-tab active" data-source="v2ex-hot" data-sub="cn-community" data-cat="tech">V2EX<span class="count">10</span></button><button class="source-tab" data-source="linuxdo" data-sub="cn-community" data-cat="tech">LinuxDo<span class="count">10</span></button><button class="source-tab" data-source="juejin" data-sub="cn-community" data-cat="tech">掘金<span class="count">0</span></button></nav>
+    <div class="source-contents">
+      <div class="source-content active" data-source-content="v2ex-hot" data-sub="cn-community" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268900" target="_blank" rel="noopener noreferrer">从游戏玩家的角度看待 AI 大人带来的影响</a></h3>
+  
+  <p class="article-meta">12/31 00:26</p>
+  <p class="article-excerpt">5 回复 · 程序员 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268885" target="_blank" rel="noopener noreferrer">自己做东西去海外搞冷启动，被 X 和 Reddit 的风控折腾麻了</a></h3>
+  
+  <p class="article-meta">12/30 21:51</p>
+  <p class="article-excerpt">7 回复 · 程序员 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268879" target="_blank" rel="noopener noreferrer">问问有没有人想写游戏引擎和基础 C++库玩</a></h3>
+  
+  <p class="article-meta">12/30 21:17</p>
+  <p class="article-excerpt">9 回复 · 程序员 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268877" target="_blank" rel="noopener noreferrer">要不要将开源协议改成 MIT + No Claude 呢？</a></h3>
+  
+  <p class="article-meta">12/30 21:02</p>
+  <p class="article-excerpt">7 回复 · 程序员 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268867" target="_blank" rel="noopener noreferrer">iPhone 除了用 AirPods 耳机，还有什么品牌的耳机推荐</a></h3>
+  
+  <p class="article-meta">12/30 20:01</p>
+  <p class="article-excerpt">5 回复 · Apple 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268835" target="_blank" rel="noopener noreferrer">我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。</a></h3>
+  
+  <p class="article-meta">12/30 17:22</p>
+  <p class="article-excerpt">16 回复 · 程序员 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268676" target="_blank" rel="noopener noreferrer">发现了能在安卓上登录 iCloud 的软件</a></h3>
+  
+  <p class="article-meta">12/30 10:04</p>
+  <p class="article-excerpt">6 回复 · Apple 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268593" target="_blank" rel="noopener noreferrer">隔空投送传文本不方便解决方案</a></h3>
+  
+  <p class="article-meta">12/29 21:03</p>
+  <p class="article-excerpt">10 回复 · Apple 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268565" target="_blank" rel="noopener noreferrer">在国内观看 Apple TV Plus 的 DNS 和代理选择</a></h3>
+  
+  <p class="article-meta">12/29 18:10</p>
+  <p class="article-excerpt">6 回复 · Apple 节点</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://www.v2ex.com/t/1268537" target="_blank" rel="noopener noreferrer">一种 iOS 无需安装软件和 Windows 同步剪贴板的方法</a></h3>
+  
+  <p class="article-meta">12/29 16:57</p>
+  <p class="article-excerpt">12 回复 · Apple 节点</p>
+  
+</article>
+  </div>
+<div class="source-content" data-source-content="linuxdo" data-sub="cn-community" data-cat="tech">
+    <article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3457545" target="_blank" rel="noopener noreferrer">感觉l站没啥意思</a></h3>
+  
+  <p class="article-meta">12/31 00:51</p>
+  <p class="article-excerpt">对不起大家，感觉L站越来越没啥意思了，我对L站的热情也慢慢消退了 26 个帖子 - 26 位参与者 阅读完整话题</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3456995" target="_blank" rel="noopener noreferrer">应许多佬友私信，发一下学生认证示例</a></h3>
+  
+  <p class="article-meta">12/30 22:18</p>
+  <p class="article-excerpt">觉得好的，可以点个赞 先上成品图 •我是用google flow p的图，登录你的谷歌账号，每天有50额度，全程无限制。 搜索栏直接搜google flow。 •然后说一下，怎么跟哈吉米聊。 •等着flow生出图来，有些字是糊的，你再让gpt免费过一遍。 •原图我放这里了 •这也是他为什么被冲烂的原因，我第一个做的就是他家的。 •然后就是印章，我把原章放这里，这个章也是我从他们那边截下来的。 •跟flow说，给我替换掉，然后生成局部特写，这样章就能在字上了 •最后一步，打开你的ps，选择替换修补，把特写和原件拼在一起，直接圈好了，换到相应位置上。 19 个帖子 - 13 位参与者 阅读完整话题</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3456694" target="_blank" rel="noopener noreferrer">在anthropic道歉之后，Reddit论坛又挖出两套设备指纹采集系统</a></h3>
+  
+  <p class="article-meta">12/30 21:02</p>
+  <p class="article-excerpt">原贴：https://www.reddit.com/r/Anthropic/comments/1ywt0a6/two_new_anthropic_fingerprinting_software_found/ 16 个帖子 - 16 位参与者 阅读完整话题</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3456319" target="_blank" rel="noopener noreferrer">智障Qwen4-35B-A3B你毁了一切！</a></h3>
+  
+  <p class="article-meta">12/30 19:27</p>
+  <p class="article-excerpt">我******，这个自部署的Qwen4（Qwen4-35B-A3B · GSQ-RCO-IQ3_XXS-Uncensored-Heretic-v3）真的是高人啊 34 个帖子 - 30 位参与者 阅读完整话题</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3455767" target="_blank" rel="noopener noreferrer">陪伴多年的“前任”如何悄悄处理掉..</a></h3>
+  
+  <p class="article-meta">12/30 17:15</p>
+  <p class="article-excerpt">陪伴我多年的柔情猫娘用了太久也算寿终正寝了，里面的纹路褶皱都被我盘光滑了，可以说是功德圆满。 问题是这玩意如何悄悄丢掉？ 63 个帖子 - 62 位参与者 阅读完整话题</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3455754" target="_blank" rel="noopener noreferrer">分享下最近肛瘘手术的经历</a></h3>
+  
+  <p class="article-meta">12/30 17:13</p>
+  <p class="article-excerpt">最近做了肛瘘手术，和各位佬们分享下期间的经历。 一、患病前期 2026年7月，某天晚上我和我老婆一起爽吃一顿烤鱼之后，我第二天上班骑车时觉得座垫不舒服，以为是内裤没缕平整搁得，不料下班后骑车仍感觉疼痛。于是疼痛位于会阴处，自己看不到，本以为是火疖子，但没想到老婆看后说表皮并没有明显的发红和白色脓点。当时反而更害怕，由于我这位置属于在蛋蛋和菊花中间靠近右侧蛋蛋的地方， 自己不好准确描述给AI，就这样模糊描述下，AI建议我挂先泌尿科（AI给出的可能性列表中肛周脓肿不是第一，首要怀疑居然是前列腺炎症）。等我挂号看病后，泌尿科医生建议我转挂肛肠科。这下是隐隐觉得菊花不保了 。 当天，肛肠科医生指检完确</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3455742" target="_blank" rel="noopener noreferrer">2026年度精选：30个值得收入囊中的开源Rust工具，强烈推荐先码住</a></h3>
+  
+  <p class="article-meta">12/30 17:13</p>
+  <p class="article-excerpt">看 X 上推荐 Rust 重写软件的帖子很多，我这里帮大家做个汇总，基本能覆盖电脑日用，有好的可以继续补充进来： Arke ★ 32.0k｜Windows 文件管理器，替代：Windows 文件资源管理器（File Explorer） Winc ★ 9.0k｜轻量代码与文本编辑器，替代：Visual Studio Code、Sublime Text 等代码编辑器 Argus ★ 44.4k｜Windows 任务管理器替代，替代：Windows 任务管理器（Task Manager） RustDesk ★ 138.5k｜开源远程桌面，替代：TeamViewer、AnyDesk 等远程控制软件 M</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3455560" target="_blank" rel="noopener noreferrer">暗号！！你说什么LLM，Agent啥的我不懂，但你说加钟我就通透了</a></h3>
+  
+  <p class="article-meta">12/30 16:44</p>
+  <p class="article-excerpt">38 个帖子 - 30 位参与者 阅读完整话题</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3455487" target="_blank" rel="noopener noreferrer">昇腾算子挑战赛 S10：300 元华为云代金券申请全流程（首次申请实测）</a></h3>
+  
+  <p class="article-meta">12/30 16:30</p>
+  <p class="article-excerpt">刚把昇腾 AI 算子挑战赛 S10 的云资源代金券首次申请提交成功，把全流程记录一下，给想薅这 300 元华为云代金券的佬友参考。 先说结论 每队最多申请 5 次，每次 300 元华为云代金券，仅队长可申请 首次申请只需要一样附件：「我的团队」截图，要能看到团队名和队长本人姓名 申请后约 2 个工作日内审核下发，节假日顺延 报名截止 2027-02-01 12:00，本赛季 CANN 9.1.0，赛题 P2345–P2349 全流程 1. 昇腾社区登录 + 实名认证 用手机号短信码登录昇腾社区（hiascend.com），到个人中心同步实名认证信息，状态变成「已通过实名认证」再往下走。没实名的</p>
+  
+</article>
+<article class="article">
+  <h3 class="article-title"><a href="https://linux.do/t/topic/3455450" target="_blank" rel="noopener noreferrer">接 上次分享Muse免审后，准备过几天发布热更新破甲Muse。</a></h3>
+  
+  <p class="article-meta">12/30 16:25</p>
+  <p class="article-excerpt">https://linux.do/t/topic/3368513聊聊目前 Muse 自动审批的最优解 之前分享过利用云电脑内置浏览器实现自动审批的方案，看到很多佬也在用 VPS 挂浏览器，或者直接在自己电脑上开个浏览器挂油猴脚本。 但这两种方式长期运行下来，稳定性还是差点意思。 一方面是 Muse 的审批卡片种类繁多，另一方面 Meta 也在持续更新卡片类型和权限机制，很难靠一套固定的脚本覆盖所有场景。 所以我个人认为，现阶段最优解还是云电脑内置方案，让 Muse 自己维护自己的审批脚本。 整个思路也很简单： 脚本运行时自动记录日志。 遇到新卡片、漏审批或异常情况时，保留相关信息。 Muse </p>
+  
+</article>
+  </div>
+<div class="source-content" data-source-content="juejin" data-sub="cn-community" data-cat="tech">
+    <p class="empty">该源今日无内容。</p>
+  </div>
+    </div>
+  </div>
+  </section>
+
+  <footer>
+    内容均来自原媒体，本站仅作摘要整理与回链。
+  </footer>
+</main>
+<script>
+  document.querySelectorAll('.tabs > .tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.dataset.tab;
+      document.querySelectorAll('.tabs > .tab').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      document.querySelectorAll('.panel').forEach(function (p) {
+        p.classList.toggle('active', p.dataset.panel === target);
+      });
+    });
+  });
+  // Scope sub-tab / source-tab toggles to the parent .panel so two L1 panels
+  // can share the same data-cat (e.g. tech main + community both data-cat=tech)
+  // without stomping on each other's active state.
+  document.querySelectorAll('.sub-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = btn.closest('.panel');
+      if (!panel) return;
+      var sub = btn.dataset.sub;
+      panel.querySelectorAll('.sub-tab').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      panel.querySelectorAll('.sub-content').forEach(function (p) {
+        p.classList.toggle('active', p.dataset.subContent === sub);
+      });
+    });
+  });
+  document.querySelectorAll('.source-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var subContent = btn.closest('.sub-content');
+      if (!subContent) return;
+      var src = btn.dataset.source;
+      subContent.querySelectorAll('.source-tab').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      subContent.querySelectorAll('.source-content').forEach(function (p) {
+        p.classList.toggle('active', p.dataset.sourceContent === src);
+      });
+    });
+  });
+  // Trading panel: asset-group sub-tabs (US/crypto/china/commodity)
+  document.querySelectorAll('.trading-group-tab').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var grp = btn.dataset.group;
+      document.querySelectorAll('.trading-group-tab').forEach(function (b) {
+        b.classList.toggle('active', b === btn);
+      });
+      document.querySelectorAll('.trading-group-content').forEach(function (p) {
+        p.classList.toggle('active', p.dataset.group === grp);
+      });
+    });
+  });
+</script>
+</body>
+</html>
